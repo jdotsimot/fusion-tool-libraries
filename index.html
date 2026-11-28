@@ -210,6 +210,11 @@ input[type="search"]::placeholder { color: var(--ink-3); }
   .side.open { transform: none; visibility: visible; }
   .close-sheet { display: inline-flex; }
 }
+/* no 3D graphics: a short notice instead of an empty stage */
+.stage-wrap.no3d { flex: none; min-height: 0; }
+.stage.no3d { flex: none; height: auto; min-height: 0; max-height: none; }
+.stage.no3d .stage-msg { position: static; padding: 18px; }
+
 /* narrow stages: smaller callouts with shorter leaders */
 @media (max-width: 520px) {
   .tag { font-size: 11.5px; padding: 4px 6px; }
@@ -790,7 +795,7 @@ let fitW = 0;
 let viewOff = { fx: 0, fy: 0 };
 function applyViewOffset() {
   const w = stage.clientWidth, h = stage.clientHeight;
-  if (!w || !h) return;
+  if (!renderer || !w || !h) return;
   camera.setViewOffset(w, h, viewOff.fx * w, viewOff.fy * h, w, h);
 }
 // Callouts that will show, as [side (+1 right, -1 left), distance of the anchor from the tool
@@ -996,7 +1001,7 @@ function setLabels(on) {
   $('#labelsBtn').setAttribute('aria-pressed', String(on));
   $('#labels').hidden = !on;
   if (parts?.dim) parts.dim.visible = parts.dimObj.visible = on && explode < 0.03;
-  applyViewOffset(); camera.updateProjectionMatrix();
+  if (renderer) { applyViewOffset(); camera.updateProjectionMatrix(); }
   needsRender = true;
 }
 
@@ -1301,7 +1306,10 @@ function stageMessage(text) {
 
 async function boot() {
   const has3d = initScene();
-  if (!has3d) stageMessage('This browser has 3D graphics turned off, so only the tool details can be shown.');
+  if (!has3d) {
+    stage.classList.add('no3d'); stage.parentElement.classList.add('no3d');
+    stageMessage('This browser has 3D graphics turned off, so only the tool details can be shown.');
+  }
   try {
     const res = await fetch('tools-data.json');
     if (!res.ok) throw new Error(String(res.status));
