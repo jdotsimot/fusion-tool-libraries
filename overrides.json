@@ -1,0 +1,9 @@
+{
+  "_about": "Fixes applied on top of the Fusion libraries when tools-data.json is built. Keyed by library name, then the first 8 characters of the tool's guid. Values replace geometry fields (inches or mm, as the tool's own unit).",
+  "Carbide Drills": {
+    "ab8009fa": {
+      "_why": "Ø.625 Carbide Drill (5/8): Fusion has overall length 3.5 with stickout 3.75. Johnathon asked (Nov 28) to make overall length longer and keep stickout. 5.25 puts 1.5 in the collet.",
+      "OAL": 5.25
+    }
+  }
+}

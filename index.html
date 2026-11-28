@@ -1,0 +1,1333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="3D viewer for Fusion tool assemblies: cutter in its holder, part numbers, stickout and an exploded view.">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Tool Assembly Viewer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: tool crib list on the left, the assembly on a lit stage, spec cards under it. Phones: stage first, list in a sheet. */
+:root {
+  --bg: #e9edf1;
+  --panel: #ffffff;
+  --panel-2: #f3f6f8;
+  --ink: #17202a;
+  --ink-2: #4f5d6b;
+  --ink-3: #7a8794;
+  --line: #d3dae1;
+  --accent: #1d52c4;          /* layout-dye blue */
+  --accent-ink: #ffffff;
+  --accent-soft: #e2eafa;
+  --stage-top: #fbfcfd;
+  --stage-bot: #dde3e9;
+  --tag-bg: rgba(255,255,255,.92);
+  --warn: #9a5b00;
+  --font-ui: "Barlow", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --r: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1216; --panel: #161b21; --panel-2: #1c2229; --ink: #e5eaef; --ink-2: #a1adb9; --ink-3: #77838f;
+    --line: #29313a; --accent: #7aa2ff; --accent-ink: #0a1222; --accent-soft: #1a2741;
+    --stage-top: #1d242c; --stage-bot: #0f1317; --tag-bg: rgba(22,27,33,.92); --warn: #e0a24a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1216; --panel: #161b21; --panel-2: #1c2229; --ink: #e5eaef; --ink-2: #a1adb9; --ink-3: #77838f;
+  --line: #29313a; --accent: #7aa2ff; --accent-ink: #0a1222; --accent-soft: #1a2741;
+  --stage-top: #1d242c; --stage-bot: #0f1317; --tag-bg: rgba(22,27,33,.92); --warn: #e0a24a;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-ui); font-size: 15px; line-height: 1.4; }
+* { box-sizing: border-box; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+.app {
+  height: 100%;
+  display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 16px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 16px;
+}
+
+/* ---------- sidebar / tool list ---------- */
+.side {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--r);
+  display: flex; flex-direction: column; min-height: 0; overflow: hidden;
+}
+.side-head { padding: 16px 16px 12px; display: grid; gap: 10px; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.brand h1 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: .01em; text-wrap: balance; }
+.brand h1 span { color: var(--accent); }
+.close-sheet { display: none; }
+.field { display: grid; gap: 4px; }
+.field label { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+select, input[type="search"] {
+  width: 100%; height: 40px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--panel-2); padding: 0 12px;
+}
+input[type="search"]::placeholder { color: var(--ink-3); }
+.count { font-size: 13px; color: var(--ink-3); }
+.list { list-style: none; margin: 0; padding: 6px; overflow-y: auto; flex: 1 1 auto; min-height: 0; }
+.list li { margin: 0; }
+.row {
+  width: 100%; text-align: left; border: 0; background: none; cursor: pointer;
+  display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 10px; align-items: start;
+  padding: 9px 10px; border-radius: 8px;
+}
+.row:hover { background: var(--panel-2); }
+.row[aria-current="true"] { background: var(--accent-soft); }
+.tno {
+  font-family: var(--font-mono); font-size: 13px; font-weight: 500; text-align: center;
+  border: 1px solid var(--line); border-radius: 6px; padding: 2px 0; background: var(--panel);
+}
+.row[aria-current="true"] .tno { border-color: var(--accent); color: var(--accent); }
+.tno.h { font-family: var(--font-ui); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.row .t1 { font-weight: 500; overflow-wrap: anywhere; }
+.row .t2 { font-size: 12.5px; color: var(--ink-3); overflow-wrap: anywhere; }
+.list .more { padding: 10px; text-align: center; }
+.list .empty { padding: 24px 12px; color: var(--ink-3); text-align: center; }
+.side-foot { border-top: 1px solid var(--line); padding: 10px 16px 12px; font-size: 12.5px; color: var(--ink-3); display: grid; gap: 6px; }
+.filebtn { justify-self: start; }
+.linkish { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font-weight: 500; }
+
+/* ---------- main ---------- */
+.main { display: flex; flex-direction: column; gap: 16px; min-height: 0; min-width: 0; }
+.topbar { display: none; }
+.stage-wrap { position: relative; flex: 1 1 auto; min-height: 380px; display: flex; flex-direction: column; }
+.stage {
+  position: relative; flex: 1 1 auto; min-height: 0; border-radius: var(--r); overflow: hidden;
+  border: 1px solid var(--line); background: linear-gradient(180deg, var(--stage-top), var(--stage-bot));
+}
+.stage canvas { display: block; touch-action: none; }
+#labels { position: absolute; inset: 0; pointer-events: none; }
+.stage-msg { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; color: var(--ink-2); }
+.stage-msg p { max-width: 36ch; margin: 0; }
+
+.controls {
+  position: absolute; left: 12px; right: 12px; bottom: 12px;
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+}
+.ctl-group {
+  display: flex; align-items: center; gap: 8px; background: var(--tag-bg); border: 1px solid var(--line);
+  border-radius: 999px; padding: 4px; backdrop-filter: blur(6px);
+}
+.btn {
+  height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid transparent; background: none;
+  cursor: pointer; font-weight: 600; font-size: 14px; white-space: nowrap;
+}
+.btn:hover { background: var(--panel-2); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); }
+.btn.primary:hover { filter: brightness(1.06); background: var(--accent); }
+.btn:disabled, input:disabled { opacity: .45; cursor: default; filter: none; }
+.btn[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.explode { display: flex; align-items: center; gap: 8px; padding-right: 10px; }
+.explode input { width: 120px; accent-color: var(--accent); }
+.seg { display: flex; }
+.seg .btn { padding: 0 11px; }
+
+/* 3D callouts */
+.tag {
+  position: absolute; pointer-events: none; font-size: 12.5px; line-height: 1.25; white-space: nowrap;
+  display: grid; gap: 1px; padding: 5px 8px; background: var(--tag-bg); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 7px; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+.tag b { font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+.tag .pn { font-family: var(--font-mono); font-weight: 500; font-size: 13px; white-space: normal; max-width: 22ch; overflow-wrap: anywhere; }
+.tag .sub { color: var(--ink-2); max-width: 26ch; overflow: hidden; text-overflow: ellipsis; }
+.tag.r { margin-left: 30px; }
+.tag.l { margin-left: -30px; }
+.tag.r::before, .tag.l::before { content: ""; position: absolute; top: 50%; width: 26px; border-top: 1.5px solid var(--accent); }
+.tag.r::before { right: 100%; margin-right: 1px; }
+.tag.l::before { left: 100%; margin-left: 1px; }
+.tag.r::after, .tag.l::after { content: ""; position: absolute; top: calc(50% - 3px); width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.tag.r::after { right: calc(100% + 25px); }
+.tag.l::after { left: calc(100% + 25px); }
+.tag.dim { color: var(--accent); border-color: var(--accent); font-family: var(--font-mono); font-weight: 500; margin-left: 0; text-align: right; }
+.tag.dim b { color: var(--accent); font-family: var(--font-ui); }
+.tag.dim::before, .tag.dim::after { display: none; }
+.tag.gl { font-size: 11.5px; color: var(--accent); border-color: transparent; background: none; box-shadow: none; padding: 0 4px; }
+.tag.gl::before { border-top-style: dashed; }
+
+/* ---------- details ---------- */
+.details { display: grid; gap: 12px; min-height: 0; overflow-y: auto; flex: 0 0 auto; max-height: 46%; }
+.title-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
+.title-row h2 { margin: 0; font-size: 22px; font-weight: 700; text-wrap: balance; overflow-wrap: anywhere; min-width: 0; }
+.title-row h2 .mono { color: var(--accent); font-size: 20px; margin-right: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; background: var(--panel); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; min-width: 0; }
+.card h3 { margin: 0 0 8px; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; margin: 0; }
+.kv dt { color: var(--ink-2); font-size: 13.5px; }
+.kv dd { margin: 0; text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 13.5px; overflow-wrap: anywhere; }
+.kv dd.txt { font-family: var(--font-ui); font-size: 14px; }
+.pn-line { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px dashed var(--line); }
+.pn-line .pn { font-family: var(--font-mono); font-size: 16px; font-weight: 500; overflow-wrap: anywhere; min-width: 0; }
+.pn-line .none { color: var(--ink-3); font-size: 14px; }
+.copy { height: 28px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel-2); cursor: pointer; font-size: 12.5px; font-weight: 600; flex: 0 0 auto; }
+.note { font-size: 13px; color: var(--ink-2); margin: 8px 0 0; overflow-wrap: anywhere; }
+.note.warn { color: var(--warn); }
+
+/* ---------- phones ---------- */
+@media (max-width: 860px) {
+  html, body { height: auto; }
+  .app { display: block; height: auto; padding-block: 0 16px; }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+  .topbar {
+    display: flex; align-items: center; gap: 10px; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+    background: var(--bg); padding-block: 10px;
+  }
+  .topbar .pick {
+    flex: 1 1 auto; min-width: 0; height: 44px; display: flex; align-items: center; gap: 10px; text-align: left;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--panel); padding: 0 12px; cursor: pointer;
+  }
+  .topbar .pick .tno { flex: 0 0 auto; padding: 1px 6px; }
+  .topbar .pick .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; min-width: 0; }
+  .topbar .pick .srch { margin-left: auto; color: var(--accent); font-weight: 600; flex: 0 0 auto; }
+  .main { gap: 12px; }
+  .stage-wrap { min-height: 0; flex: none; gap: 8px; }
+  .stage { height: 58vh; min-height: 320px; max-height: 600px; flex: none; }
+  .controls { position: static; }
+  .details { max-height: none; overflow: visible; }
+  .explode input { width: 90px; }
+  .side {
+    position: fixed; inset: 0; z-index: 20; border-radius: 0; border: 0;
+    padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+    padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px);
+    transform: translateY(102%); transition: transform .22s ease; visibility: hidden;
+  }
+  .side.open { transform: none; visibility: visible; }
+  .close-sheet { display: inline-flex; }
+}
+/* narrow stages: smaller callouts with shorter leaders */
+@media (max-width: 520px) {
+  .tag { font-size: 11.5px; padding: 4px 6px; }
+  .tag b { font-size: 9.5px; }
+  .tag .pn { font-size: 11.5px; max-width: 20ch; }
+  .tag .sub { max-width: 20ch; }
+  .tag.r { margin-left: 20px; }
+  .tag.l { margin-left: -20px; }
+  .tag.dim { margin-left: 0; }
+  .tag.r::before, .tag.l::before { width: 16px; }
+  .tag.r::after { right: calc(100% + 15px); }
+  .tag.l::after { left: calc(100% + 15px); }
+}
+@media (prefers-reduced-motion: reduce) { .side { transition: none; } }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <aside class="side" id="side" aria-label="Tool list">
+    <div class="side-head">
+      <div class="brand">
+        <h1>Tool Assembly <span>Viewer</span></h1>
+        <button class="btn close-sheet" id="closeSheet" type="button">Done</button>
+      </div>
+      <div class="field">
+        <label for="lib">Library</label>
+        <select id="lib"></select>
+      </div>
+      <div class="field">
+        <label for="q">Search</label>
+        <input id="q" type="search" placeholder="T12, 1/2 end mill, 22311, YG1…" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="count" id="count">Loading tool libraries…</div>
+    </div>
+    <ul class="list" id="list"></ul>
+    <div class="side-foot">
+      <div id="source">Tool data from your Fusion libraries.</div>
+      <div><button class="linkish filebtn" id="openFile" type="button">Open a Fusion library (.json)</button></div>
+      <input id="file" type="file" accept=".json,application/json" hidden>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <button class="pick" id="openSheet" type="button" aria-controls="side">
+        <span class="tno" id="pickNo">–</span><span class="nm" id="pickName">Choose a tool</span><span class="srch">Tools</span>
+      </button>
+    </div>
+
+    <div class="stage-wrap">
+    <section class="stage" id="stage" aria-label="3D view of the tool assembly">
+      <div id="labels"></div>
+      <div class="stage-msg" id="stageMsg"><p>Loading tool libraries…</p></div>
+    </section>
+      <div class="controls" id="controls" hidden>
+        <div class="ctl-group explode">
+          <button class="btn primary" id="explodeBtn" type="button">Explode</button>
+          <input id="explode" type="range" min="0" max="100" value="0" aria-label="Explode amount">
+        </div>
+        <div class="ctl-group">
+          <button class="btn" id="labelsBtn" type="button" aria-pressed="true">Labels</button>
+          <button class="btn" id="resetBtn" type="button">Reset view</button>
+        </div>
+        <div class="ctl-group seg" role="group" aria-label="Units">
+          <button class="btn" id="uIn" type="button" aria-pressed="false">in</button>
+          <button class="btn" id="uMm" type="button" aria-pressed="false">mm</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="details" id="details" aria-live="polite"></section>
+  </div>
+</div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const $ = (s) => document.querySelector(s);
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch { /* storage off */ } },
+};
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const num = (v, d = 0) => (typeof v === 'number' && isFinite(v) ? v : d);
+const str = (v) => (typeof v === 'string' ? v.trim() : '');
+const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x';
+const MMF = (u) => (u === 'mm' ? 1 : 25.4);
+const D2R = Math.PI / 180;
+
+/* =============================== data =============================== */
+let LIBS = [];
+const KEEP = ['DC','DCX','LCF','LB','OAL','SFDM','NOF','RE','SIG','TA','TP','shoulder-length','shoulder-diameter','tip-diameter','tip-length','tip-offset','thread-profile-angle','HAND'];
+
+function mkLib(name, rows) {
+  const lib = { name, slug: slug(name), tools: [] };
+  const seen = new Set();
+  rows.forEach((t, i) => {
+    const type = str(t.t);
+    const holder = t.holder || null;
+    const tool = {
+      lib, type, desc: str(t.d), id: str(t.id) || String(i),
+      num: typeof t.n === 'number' ? t.n : null,
+      unit: type === 'holder' ? (holder?.u === 'in' ? 'in' : 'mm') : (t.u === 'mm' ? 'mm' : 'in'),
+      pid: str(t.p), vendor: str(t.v), mat: str(t.m), comment: str(t.c),
+      g: t.g || {}, shaft: Array.isArray(t.sh) && t.sh.length ? t.sh : null, shaftUnit: t.shu || null, holder,
+    };
+    let key = lib.slug + '-' + slug(tool.id);
+    while (seen.has(key)) key += 'x';
+    seen.add(key);
+    tool.key = key;
+    tool.name = tool.desc || (type === 'holder' ? (holder?.d || 'Holder') : '(no description)');
+    tool.hay = [tool.num != null ? 't' + tool.num : '', tool.desc, tool.pid, tool.vendor, type,
+      holder?.d, holder?.p, holder?.v, tool.comment].join(' ').toLowerCase().replace(/[øØ⌀]/g, 'ø');
+    lib.tools.push(tool);
+  });
+  lib.tools.sort((a, b) => {
+    const ah = a.type === 'holder', bh = b.type === 'holder';
+    if (ah !== bh) return ah ? 1 : -1;
+    if (a.num != null && b.num != null && a.num !== b.num) return a.num - b.num;
+    if ((a.num == null) !== (b.num == null)) return a.num == null ? 1 : -1;
+    if (!a.desc !== !b.desc) return a.desc ? -1 : 1;
+    return a.desc.localeCompare(b.desc, undefined, { numeric: true });
+  });
+  return lib;
+}
+
+function fromCompact(data) {
+  const H = Array.isArray(data.holders) ? data.holders : [];
+  return (data.libraries || []).map((l) =>
+    mkLib(l.name, (l.tools || []).map((t) => ({ ...t, holder: t.h != null && H[t.h] ? H[t.h] : null }))));
+}
+
+function holderFromFusion(h) {
+  if (!h || !Array.isArray(h.segments) || !h.segments.length) return null;
+  return {
+    d: str(h.description), p: str(h['product-id']), v: str(h.vendor), u: h.unit === 'millimeters' ? 'mm' : 'in',
+    s: h.segments.map((s) => [num(s.height), num(s['lower-diameter']), num(s['upper-diameter'])]),
+    gl: typeof h.gaugeLength === 'number' ? h.gaugeLength : undefined,
+  };
+}
+
+function fromFusion(raw, name) {
+  const list = Array.isArray(raw?.data) ? raw.data : [];
+  const rows = [];
+  let skipped = 0;
+  list.forEach((t, i) => {
+    if (!t || typeof t !== 'object') return;
+    const id = str(t.guid).slice(0, 8) || String(i);
+    if (t.type === 'holder') {
+      const h = holderFromFusion(t);
+      if (h) rows.push({ t: 'holder', d: str(t.description), id, holder: h }); else skipped++;
+      return;
+    }
+    const g = t.geometry || {};
+    if (typeof g.DC !== 'number') { skipped++; return; }
+    const gg = {};
+    for (const k of KEEP) if (g[k] != null && g[k] !== '') gg[k] = g[k];
+    if (Array.isArray(g.profile)) gg.profile = g.profile.map((p) => p && p.end).filter((e) => Array.isArray(e) && e.length === 2);
+    const pp = t['post-process'] || {};
+    const sh = t.shaft && Array.isArray(t.shaft.segments) && t.shaft.segments.length
+      ? t.shaft.segments.map((s) => [num(s.height), num(s['lower-diameter']), num(s['upper-diameter'])]) : null;
+    rows.push({
+      t: str(t.type), d: str(t.description), id, n: pp.number, u: t.unit === 'millimeters' ? 'mm' : 'in',
+      p: str(t['product-id']), v: str(t.vendor), m: str(t.BMC), c: str(pp.comment), g: gg, sh,
+      shu: t.shaft?.unit === 'millimeters' ? 'mm' : t.shaft?.unit === 'inches' ? 'in' : null,
+      holder: holderFromFusion(t.holder),
+    });
+  });
+  const lib = mkLib(name, rows);
+  lib.skipped = skipped;
+  return lib;
+}
+
+/* ============================ geometry ============================= */
+// A profile is the outline of a turned part: points (r, z) from the axis at the bottom,
+// up the outside, back to the axis at the top. z runs up the tool axis, tip at 0.
+class Profile {
+  constructor() { this.pts = []; }
+  add(r, z, smooth = false) {
+    r = Math.max(0, r);
+    const last = this.pts[this.pts.length - 1];
+    if (last && Math.abs(last.r - r) < 1e-7 && Math.abs(last.z - z) < 1e-7) { if (smooth) last.smooth = true; return this; }
+    this.pts.push({ r, z, smooth });
+    return this;
+  }
+  arc(cr, cz, rad, a0, a1, n) {
+    for (let i = 1; i <= n; i++) {
+      const a = (a0 + (a1 - a0) * (i / n)) * D2R;
+      this.add(cr + rad * Math.cos(a), cz + rad * Math.sin(a), i < n);
+    }
+    return this;
+  }
+  get last() { return this.pts[this.pts.length - 1]; }
+}
+
+const KIND = {
+  'flat end mill': 'mill', 'bull nose end mill': 'mill', 'ball end mill': 'ball', 'lollipop mill': 'ball',
+  'face mill': 'face', 'tapered mill': 'taper', 'dovetail mill': 'dovetail', 'radius mill': 'radius',
+  'slot mill': 'slot', 'form mill': 'form', 'thread mill': 'thread', 'chamfer mill': 'chamfer',
+  'spot drill': 'spot', 'drill': 'drill', 'center drill': 'center', 'counter sink': 'csink',
+  'counter bore': 'mill', 'reamer': 'reamer', 'boring bar': 'bore', 'tap right hand': 'tap',
+  'tap left hand': 'tap', 'probe': 'probe',
+};
+const FLUTES = { // helix angle (deg), share of each pitch that is flute gully
+  mill: [35, .36], ball: [30, .36], taper: [30, .36], dovetail: [0, .3], radius: [0, .3], slot: [0, .28],
+  face: [0, .16], thread: [0, .24], chamfer: [0, .3], spot: [20, .38], drill: [30, .42], center: [0, .3],
+  csink: [0, .28], reamer: [0, .22], tap: [0, .22], form: [0, 0], bore: [0, 0], probe: [0, 0],
+};
+
+function cutterModel(tool) {
+  const g = tool.g;
+  let kind = KIND[tool.type] || 'mill';
+  if (kind === 'form' && !(Array.isArray(g.profile) && g.profile.length > 2)) kind = 'mill';
+  const DC = Math.max(num(g.DC), 0.001), R = DC / 2;
+  const LCF = Math.max(num(g.LCF), 0);
+  let SL = Math.max(num(g['shoulder-length'], LCF), LCF);
+  const SDraw = num(g['shoulder-diameter']);
+  const SD = SDraw > 0 ? SDraw : DC;
+  const SF = num(g.SFDM) > 0 ? g.SFDM : (kind === 'probe' ? DC * 0.5 : DC);
+  const RE = Math.min(Math.max(num(g.RE), 0), R * 0.999);
+  const SIG = num(g.SIG) > 0 && num(g.SIG) < 180 ? g.SIG : 118;
+  const TA = num(g.TA);
+  const TP = num(g.TP);
+  const tipD = Math.max(num(g['tip-diameter']), 0), tipL = Math.max(num(g['tip-length']), 0);
+  const LB = Math.max(num(g.LB), 0);
+  let OAL = num(g.OAL);
+  if (!(OAL > 0)) OAL = Math.max(LB, SL + SF * 2, DC);
+  const p = new Profile();
+  let cutTop = LCF, insert = null;
+  p.add(0, 0);
+
+  const thread = (lead) => {
+    const pitch = TP > 0 ? TP : DC * 0.1;
+    const vp = LCF / pitch > 48 ? LCF / 48 : pitch;
+    const depth = Math.min(0.6134 * vp, R * 0.3);
+    const rMin = R - depth;
+    const leadLen = lead ? Math.min(3 * vp, LCF * 0.4) : 0;
+    const major = (z) => (leadLen > 0 ? rMin + (R - rMin) * Math.min(1, z / leadLen) : R);
+    p.add(lead ? rMin * 0.9 : rMin, 0);
+    for (let k = 0; k * vp < LCF - 1e-9; k++) {
+      p.add(rMin, k * vp);
+      const zc = k * vp + vp / 2;
+      if (zc <= LCF) p.add(major(zc), zc);
+    }
+    p.add(rMin, LCF);
+    return rMin;
+  };
+
+  if (kind === 'form') {
+    const pts = g.profile.map(([r, z]) => ({ r: Math.abs(num(r)), z: num(z) }));
+    if (pts[0].r > 1e-9 || Math.abs(pts[0].z) > 1e-9) p.add(pts[0].r, pts[0].z);
+    pts.forEach((q) => p.add(q.r, q.z));
+    const maxR = Math.max(...pts.map((q) => q.r));
+    cutTop = Math.max(...pts.filter((q) => q.r >= maxR * 0.75).map((q) => q.z));
+    const top = Math.max(...pts.map((q) => q.z));
+    if (p.last.r > 1e-9) p.add(0, top);
+    return finish(p, { kind, DC, R, LCF, SL, OAL: Math.max(top, 1e-3), LB, SF, cutTop, nof: g.NOF, insert, ownTop: true });
+  }
+
+  switch (kind) {
+    case 'ball': {
+      p.arc(0, R, R, -90, 0, 18);
+      if (LCF > R) p.add(R, LCF);
+      cutTop = Math.max(LCF, R * 0.6);
+      break;
+    }
+    case 'probe': {
+      const rs = Math.min(SF / 2, R * 0.6);
+      const phi = Math.acos(Math.min(rs / R, 0.999)) / D2R;
+      p.arc(0, R, R, -90, phi, 16);
+      cutTop = R * 2;
+      SL = Math.max(SL, p.last.z);
+      break;
+    }
+    case 'taper':
+    case 'dovetail':
+    case 'mill':
+    case 'face': {
+      const re = Math.min(RE, LCF > 0 ? LCF : RE);
+      p.add(R - re, 0);
+      if (re > 0) p.arc(R - re, re, re, -90, 0, 8);
+      let rTop = R;
+      if (kind === 'taper') rTop = R + LCF * Math.tan(TA * D2R);
+      if (kind === 'dovetail') rTop = Math.max(R - LCF * Math.tan(TA * D2R), R * 0.2);
+      if (LCF > p.last.z) p.add(rTop, LCF);
+      break;
+    }
+    case 'radius': {
+      const r0 = R, t0 = Math.min(tipL, LCF);
+      p.add(r0, 0); p.add(r0, t0);
+      if (RE > 0) p.arc(r0 + RE, t0, RE, 180, 90, 10);
+      if (LCF > p.last.z) p.add(p.last.r, LCF);
+      break;
+    }
+    case 'slot': {
+      const w = Math.max(LCF, DC * 0.02), re = Math.min(RE, w / 2);
+      p.add(R - re, 0);
+      if (re > 0) p.arc(R - re, re, re, -90, 0, 6);
+      p.add(R, w - re);
+      if (re > 0) p.arc(R - re, w - re, re, 0, 90, 6);
+      p.add(Math.min(SD, DC) / 2, w);
+      break;
+    }
+    case 'drill':
+    case 'spot':
+    case 'csink': {
+      const r0 = Math.min(tipD / 2, R * 0.9);
+      if (r0 > 0) p.add(r0, 0);
+      const hc = (R - r0) / Math.tan((SIG / 2) * D2R);
+      p.add(R, hc);
+      if (LCF > hc) p.add(R, LCF);
+      cutTop = Math.max(LCF, hc);
+      break;
+    }
+    case 'center': {
+      const rp = Math.min(tipD > 0 ? tipD / 2 : R * 0.4, R);
+      const hp = rp / Math.tan((SIG / 2) * D2R);
+      p.add(rp, hp);
+      const zt = Math.max(tipL, hp);
+      p.add(rp, zt);
+      const half = (TA > 0 && TA < 170 ? TA : 60) / 2;
+      const hc = (R - rp) / Math.tan(half * D2R);
+      p.add(R, zt + hc);
+      cutTop = Math.max(LCF, zt + hc);
+      break;
+    }
+    case 'chamfer': {
+      const r0 = Math.min(tipD / 2, R * 0.98);
+      const ta = TA > 0 && TA < 89 ? TA : 45;
+      if (r0 > 0) p.add(r0, 0);
+      const hc = (R - r0) / Math.tan(ta * D2R);
+      p.add(R, hc);
+      if (LCF > hc) p.add(R, LCF);
+      cutTop = Math.max(LCF, hc);
+      break;
+    }
+    case 'reamer': {
+      const ch = Math.min(R * 0.12, Math.max(LCF, R) * 0.2);
+      p.add(R - ch, 0); p.add(R, ch);
+      if (LCF > ch) p.add(R, LCF);
+      break;
+    }
+    case 'tap': {
+      const rMin = thread(true);
+      const neck = Math.min(rMin, SF / 2);
+      p.add(neck, LCF);
+      break;
+    }
+    case 'thread': {
+      thread(false);
+      break;
+    }
+    case 'bore': {
+      const rb = SF / 2;
+      p.add(rb, 0);
+      const hIns = Math.min(Math.max(LCF, rb * 0.5), Math.max(rb * 1.2, 0.001));
+      const x0 = rb * 0.35, x1 = Math.max(R, rb * 1.1);
+      insert = { x0, x1, h: hIns, d: rb * 0.55 };
+      cutTop = 0;
+      break;
+    }
+  }
+
+  // Body between the flutes and the shoulder.
+  const top = p.last;
+  if (SL > top.z + 1e-9) {
+    if (kind === 'taper') p.add(SD / 2, SL);
+    else if (kind === 'csink') p.add(Math.min(SF, top.r * 2) / 2, SL);
+    else if (kind === 'bore' || kind === 'probe' || kind === 'tap') p.add(top.r, SL);
+    else {
+      const rs = (SDraw > 0 ? SD : top.r * 2) / 2;
+      if (rs < top.r - 1e-6) { p.add(rs, Math.min(top.z + (top.r - rs), SL)); p.add(rs, SL); }
+      else p.add(rs, SL);
+    }
+  }
+  return finish(p, { kind, DC, R, LCF, SL, OAL, LB, SF, cutTop, nof: g.NOF, insert, shaft: tool.shaft,
+    shaftF: tool.shaft ? MMF(tool.shaftUnit || tool.unit) / MMF(tool.unit) : 1 });
+}
+
+function finish(p, m) {
+  if (!m.ownTop) {
+    let z = p.last.z;
+    const OAL = Math.max(m.OAL, z + 1e-3);
+    if (m.shaft) {
+      for (const [h0, lo0, up0] of m.shaft) {
+        if (z >= OAL - 1e-9) break;
+        const h = Math.max(num(h0) * m.shaftF, 0), lo = num(lo0) * m.shaftF / 2, up = num(up0) * m.shaftF / 2;
+        p.add(lo, z);
+        if (z + h > OAL) { p.add(lo + (up - lo) * ((OAL - z) / h), OAL); z = OAL; break; }
+        z += h; p.add(up, z);
+      }
+    }
+    const rS = m.SF / 2;
+    if (z < OAL - 1e-9) {
+      const rc = p.last.r;
+      if (Math.abs(rc - rS) > 1e-6 && !m.shaft) {
+        const dz = Math.min(Math.abs(rc - rS), (OAL - z) * 0.4);
+        p.add(rS, z + dz);
+      } else p.add(rS, z);
+      p.add(rS, OAL);
+    }
+    p.add(0, OAL);
+    m.OAL = OAL;
+  }
+  m.profile = p.pts;
+  m.maxR = Math.max(...p.pts.map((q) => q.r), m.insert ? m.insert.x1 : 0);
+  m.shankR = shankRadiusAt(p.pts);
+  const fl = FLUTES[m.kind] || [0, 0];
+  m.helix = fl[0]; m.gully = fl[1];
+  m.nof = Math.max(1, Math.min(24, Math.round(num(m.nof, 2))));
+  return m;
+}
+
+function shankRadiusAt(pts) {
+  // radius just below the top cap: what the holder grips
+  for (let i = pts.length - 1; i >= 0; i--) if (pts[i].r > 0) return pts[i].r;
+  return 0;
+}
+
+function holderModel(h, cut) {
+  const f = MMF(h.u);
+  const segs = (h.s || []).map(([hh, lo, up]) => [Math.max(num(hh), 0) * f, Math.max(num(lo), 0) * f / 2, Math.max(num(up), 0) * f / 2]);
+  const H = segs.reduce((a, s) => a + s[0], 0);
+  const gl = typeof h.gl === 'number' && h.gl > 0 ? h.gl * f : H;
+  const p = new Profile();
+  const noseR = segs.length ? segs[0][1] : 0;
+  let bore = 0, boreR = 0;
+  if (cut) {
+    const ins = cut.insertion;
+    boreR = cut.shankR * cut.f * 1.003;
+    if (ins > 0.3 && boreR > 0 && boreR < noseR * 0.985) bore = Math.min(ins, H * 0.92);
+  }
+  p.add(0, bore);
+  if (bore > 0) { p.add(boreR, bore); p.add(boreR, 0); }
+  let z = 0;
+  for (const [hh, lo, up] of segs) { p.add(lo, z); z += hh; p.add(up, z); }
+  p.add(0, H);
+  const rAt = (zq) => {
+    let zz = 0;
+    for (const [hh, lo, up] of segs) {
+      if (zq <= zz + hh && hh > 0) return lo + (up - lo) * ((zq - zz) / hh);
+      zz += hh;
+    }
+    return segs.length ? segs[segs.length - 1][2] : 0;
+  };
+  return { profile: p.pts, H, gl, rAt, noseR, maxR: Math.max(0, ...p.pts.map((q) => q.r)) };
+}
+
+const COLORS = {
+  carbide: { cut: '#6c737b', body: '#a8afb7' },
+  hss: { cut: '#bfc6cd', body: '#c9cfd5' },
+  ti: { cut: '#d4a542', body: '#c2c8ce' },
+  other: { cut: '#9aa2aa', body: '#b9c0c7' },
+  holder: '#8b949e', taper: '#6c757f', insert: '#33383e',
+};
+const matKey = (m) => (/carbide/i.test(m) ? 'carbide' : /ti|tin|altin|coat/i.test(m) ? 'ti' : /hss|cobalt|steel/i.test(m) ? 'hss' : 'other');
+
+// Revolve a profile into a mesh. Every profile corner stays sharp, curves stay smooth.
+// colorAt(tag, theta, z) returns a THREE.Color for each vertex.
+function revolve(pts, scale, tagOf, colorAt, refR = 0, segs = 96) {
+  const pos = [], nor = [], col = [], idx = [];
+  const n = pts.length;
+  const segN = [];
+  for (let i = 0; i < n - 1; i++) {
+    const dr = pts[i + 1].r - pts[i].r, dz = pts[i + 1].z - pts[i].z;
+    const L = Math.hypot(dr, dz);
+    segN.push(L > 1e-12 ? [dz / L, -dr / L] : null);
+  }
+  const normAt = (i, s) => { // normal at point i for segment s
+    const own = segN[s];
+    if (!pts[i].smooth) return own;
+    const other = i === s ? segN[s - 1] : segN[s + 1];
+    if (!other) return own;
+    const a = own[0] + other[0], b = own[1] + other[1], L = Math.hypot(a, b) || 1;
+    return [a / L, b / L];
+  };
+  const c = new THREE.Color();
+  for (let s = 0; s < n - 1; s++) {
+    if (!segN[s]) continue;
+    const a = pts[s], b = pts[s + 1];
+    const tag = tagOf(a, b);
+    const len = Math.hypot(b.r - a.r, b.z - a.z);
+    const steps = tag === 'cut' ? Math.min(140, Math.max(1, Math.ceil(len / (Math.max(refR, a.r, b.r, 1e-6) * 0.12)))) : 1;
+    const na = normAt(s, s), nb = normAt(s + 1, s);
+    for (let k = 0; k < steps; k++) {
+      const t0 = k / steps, t1 = (k + 1) / steps;
+      const p0 = { r: a.r + (b.r - a.r) * t0, z: a.z + (b.z - a.z) * t0 };
+      const p1 = { r: a.r + (b.r - a.r) * t1, z: a.z + (b.z - a.z) * t1 };
+      const n0 = k === 0 ? na : segN[s], n1 = k === steps - 1 ? nb : segN[s];
+      const base = pos.length / 3;
+      for (const [pp, nn] of [[p0, n0], [p1, n1]]) {
+        for (let j = 0; j <= segs; j++) {
+          const th = (j / segs) * Math.PI * 2, ct = Math.cos(th), st = Math.sin(th);
+          pos.push(pp.r * ct * scale, pp.z * scale, pp.r * st * scale);
+          nor.push(nn[0] * ct, nn[1], nn[0] * st);
+          colorAt(c, tag, th, pp.z, pp.r);
+          col.push(c.r, c.g, c.b);
+        }
+      }
+      for (let j = 0; j < segs; j++) {
+        const a0 = base + j, a1 = base + j + 1, b0 = base + segs + 1 + j, b1 = b0 + 1;
+        idx.push(a0, b0, a1, a1, b0, b1);
+      }
+    }
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  geo.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
+  geo.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  geo.setIndex(idx);
+  geo.computeBoundingBox(); geo.computeBoundingSphere();
+  return geo;
+}
+
+/* ============================== scene ============================== */
+const stage = $('#stage');
+let renderer, scene, camera, controls, labelRenderer, needsRender = true;
+const world = new THREE.Group();
+let parts = null; // current assembly
+let explode = 0, explodeTarget = 0, labelsOn = store.get('tav.labels') !== '0';
+let unitPref = store.get('tav.unit') || ''; // '' = follow the tool
+let camAnim = null;
+
+function initScene() {
+  try {
+    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  } catch (e) {
+    return false;
+  }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.05;
+  stage.prepend(renderer.domElement);
+  labelRenderer = new CSS2DRenderer({ element: $('#labels') });
+  scene = new THREE.Scene();
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.03).texture;
+  const key = new THREE.DirectionalLight(0xffffff, 1.4); key.position.set(2, 3, 2.5); scene.add(key);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x8090a0, 0.35));
+  scene.add(world);
+  camera = new THREE.PerspectiveCamera(28, 1, 1, 20000);
+  camera.position.set(400, 220, 520);
+  controls = new OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true; controls.dampingFactor = 0.12;
+  controls.addEventListener('change', () => { needsRender = true; });
+  controls.addEventListener('start', () => { camAnim = null; });
+  new ResizeObserver(resize).observe(stage);
+  resize();
+  renderer.setAnimationLoop(tick);
+  return true;
+}
+
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  if (!w || !h) return;
+  renderer.setSize(w, h);
+  labelRenderer.setSize(w, h);
+  camera.aspect = w / h;
+  applyViewOffset();
+  camera.updateProjectionMatrix();
+  needsRender = true;
+  // a big change in width (turning a phone, resizing the window) reframes the tool
+  if (parts && Math.abs(w - fitW) > 60) fitView(false);
+}
+let fitW = 0;
+// The view is shifted (as a share of the stage size) so the model sits where its callouts fit.
+let viewOff = { fx: 0, fy: 0 };
+function applyViewOffset() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  if (!w || !h) return;
+  camera.setViewOffset(w, h, viewOff.fx * w, viewOff.fy * h, w, h);
+}
+// Callouts that will show, as [side (+1 right, -1 left), distance of the anchor from the tool
+// axis in model mm, how far the callout reaches past its anchor in px].
+function calloutReach(exTarget) {
+  const out = [];
+  if (!labelsOn || !parts) return out;
+  const host = $('#labels');
+  const objs = [];
+  for (const g of parts.facing) g.traverse((o) => { if (o.isCSS2DObject) objs.push(o); });
+  for (const o of objs) {
+    if (o === parts.dimObj && !(exTarget < 0.03)) continue;
+    const c = o.element.cloneNode(true);
+    c.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden;transform:none';
+    host.appendChild(c);
+    const w = c.offsetWidth, m = parseFloat(getComputedStyle(c).marginLeft) || 0;
+    c.remove();
+    if (!w) continue;
+    const right = o.center.x < 0.5;
+    out.push([right ? 1 : -1, Math.abs(o.position.x), right ? m + w : w - m]);
+  }
+  if (parts.dim && exTarget < 0.03) out.push([-1, Math.abs(parts.dimObj.position.x) - 2, 0]);
+  return out;
+}
+
+let lastT = 0;
+function tick(t) {
+  const dt = Math.min(0.05, (t - lastT) / 1000 || 0.016); lastT = t;
+  if (Math.abs(explode - explodeTarget) > 1e-4) {
+    explode = reduceMotion ? explodeTarget : explode + (explodeTarget - explode) * Math.min(1, dt * 9);
+    if (Math.abs(explode - explodeTarget) < 0.002) explode = explodeTarget;
+    $('#explode').value = Math.round(explode * 100);
+    placeParts();
+    needsRender = true;
+  }
+  if (camAnim) {
+    const k = reduceMotion ? 1 : Math.min(1, (t - camAnim.t0) / 420);
+    const e = 1 - Math.pow(1 - k, 3);
+    controls.target.lerpVectors(camAnim.fromT, camAnim.toT, e);
+    camera.position.lerpVectors(camAnim.fromP, camAnim.toP, e);
+    if (k >= 1) camAnim = null;
+    needsRender = true;
+  }
+  const moved = controls.update();
+  if (moved || needsRender) {
+    faceCamera();
+    renderer.render(scene, camera);
+    labelRenderer.render(scene, camera);
+    needsRender = false;
+  }
+}
+
+// Tag groups turn about the tool axis so tags always sit on the screen's left and right.
+function faceCamera() {
+  if (!parts) return;
+  const a = Math.atan2(camera.position.x - controls.target.x, camera.position.z - controls.target.z);
+  for (const g of parts.facing) g.rotation.y = a;
+}
+
+function clearParts() {
+  if (!parts) return;
+  world.traverse((o) => {
+    if (o.geometry) o.geometry.dispose();
+    if (o.material) o.material.dispose?.();
+    if (o.isCSS2DObject) o.element.remove();
+  });
+  world.clear();
+  parts = null;
+}
+
+function metal(rough = 0.34, metalness = 0.82) {
+  return new THREE.MeshStandardMaterial({ vertexColors: true, metalness, roughness: rough, envMapIntensity: 1.0 });
+}
+function edgeLines(geo, angle = 28) {
+  const e = new THREE.LineSegments(new THREE.EdgesGeometry(geo, angle),
+    new THREE.LineBasicMaterial({ color: 0x0d141b, transparent: true, opacity: 0.28 }));
+  e.renderOrder = 1;
+  return e;
+}
+function tagEl(cls, html) { const d = document.createElement('div'); d.className = 'tag ' + cls; d.innerHTML = html; return d; }
+function css2d(el, x, y, cx) { const o = new CSS2DObject(el); o.position.set(x, y, 0); o.center.set(cx, 0.5); return o; }
+
+function buildAssembly(tool) {
+  clearParts();
+  const accent = new THREE.Color(getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#1d52c4');
+  const P = { tool, facing: [], cutter: null, holderGroup: null };
+  const isHolderOnly = tool.type === 'holder';
+  let cut = null;
+
+  if (!isHolderOnly) {
+    cut = cutterModel(tool);
+    cut.f = MMF(tool.unit);
+    cut.insertion = Math.max(0, (cut.OAL - cut.LB)) * cut.f;
+    const pal = COLORS[matKey(tool.mat)];
+    const cCut = new THREE.Color(pal.cut), cBody = new THREE.Color(pal.body), dark = new THREE.Color(pal.cut).multiplyScalar(0.34);
+    const lead = cut.helix > 0 ? (Math.PI * cut.DC) / Math.tan(cut.helix * D2R) : Infinity;
+    const tagOf = (a, b) => ((a.z + b.z) / 2 <= cut.cutTop + 1e-9 ? 'cut' : 'body');
+    const colorAt = (c, tag, th, z) => {
+      if (tag !== 'cut') return c.copy(cBody);
+      if (!cut.gully) return c.copy(cCut);
+      let ph = ((th / (Math.PI * 2)) - (isFinite(lead) ? z / lead : 0)) * cut.nof;
+      ph -= Math.floor(ph);
+      return c.copy(ph < cut.gully ? dark : cCut);
+    };
+    const geo = revolve(cut.profile, cut.f, tagOf, colorAt, cut.R);
+    const g = new THREE.Group();
+    g.add(new THREE.Mesh(geo, metal(0.3, 0.85)));
+    g.add(edgeLines(geo));
+    if (cut.insert) {
+      const ins = cut.insert, f = cut.f;
+      const bx = new THREE.BoxGeometry((ins.x1 - ins.x0) * f, ins.h * f, ins.d * f);
+      const m = new THREE.Mesh(bx, new THREE.MeshStandardMaterial({ color: COLORS.insert, metalness: 0.5, roughness: 0.45 }));
+      m.position.set(((ins.x0 + ins.x1) / 2) * f, (ins.h / 2) * f, 0);
+      g.add(m);
+    }
+    const face = new THREE.Group(); g.add(face); P.facing.push(face);
+    const zLab = Math.min(Math.max(cut.cutTop, cut.LCF) * 0.5, cut.OAL * 0.45) * cut.f;
+    const rLab = radiusAt(cut.profile, zLab / cut.f) * cut.f;
+    const lab = tagEl('r', `<b>Cutter${tool.num != null ? ' · T' + tool.num : ''}</b><span class="pn">${esc(tool.pid || 'No part number')}</span><span class="sub">${esc(tool.vendor || typeName(tool.type))}</span>`);
+    face.add(css2d(lab, rLab, zLab, 0));
+    P.cutterLabel = lab;
+    world.add(g);
+    P.cutter = g;
+    P.cut = cut;
+  }
+
+  const h = tool.holder;
+  if (h) {
+    const hm = holderModel(h, cut);
+    const cH = new THREE.Color(COLORS.holder), cT = new THREE.Color(COLORS.taper);
+    const tagOf = (a, b) => ((a.z + b.z) / 2 > hm.gl + 0.05 ? 'taper' : 'holder');
+    const geo = revolve(hm.profile, 1, tagOf, (c, tag) => c.copy(tag === 'taper' ? cT : cH));
+    const g = new THREE.Group();
+    g.add(new THREE.Mesh(geo, metal(0.38, 0.78)));
+    g.add(edgeLines(geo));
+    // gauge line ring
+    const glz = Math.min(hm.gl, hm.H);
+    const rg = hm.rAt(glz);
+    const ring = new THREE.Mesh(new THREE.RingGeometry(rg * 1.04 + 0.6, rg * 1.04 + 2.2, 96).rotateX(-Math.PI / 2),
+      new THREE.MeshBasicMaterial({ color: accent, side: THREE.DoubleSide, transparent: true, opacity: 0.9 }));
+    ring.position.y = glz;
+    g.add(ring);
+    const face = new THREE.Group(); g.add(face); P.facing.push(face);
+    const zLab = Math.min(hm.H * 0.4, hm.gl * 0.6);
+    const lab = tagEl('r', `<b>Holder</b><span class="pn">${esc(h.p || 'No part number')}</span><span class="sub">${esc(h.v || h.d || '')}</span>`);
+    face.add(css2d(lab, hm.rAt(zLab), zLab, 0));
+    const glLab = tagEl('l gl', 'Gauge line');
+    face.add(css2d(glLab, -(rg * 1.04 + 2.2), glz, 1));
+    P.holderLabels = [lab, glLab];
+    world.add(g);
+    P.holderGroup = g;
+    P.hm = hm;
+  }
+
+  // stickout dimension (assembled only)
+  if (cut && P.hm) {
+    const LBmm = cut.LB * cut.f;
+    const x = -(Math.max(cut.maxR * cut.f, P.hm.noseR) + 6);
+    const dim = new THREE.Group();
+    const pts = [new THREE.Vector3(x, 0, 0), new THREE.Vector3(x, LBmm, 0),
+      new THREE.Vector3(x - 4, 0, 0), new THREE.Vector3(-cut.R * cut.f * 0.2, 0, 0),
+      new THREE.Vector3(x - 4, LBmm, 0), new THREE.Vector3(-P.hm.noseR * 0.9, LBmm, 0)];
+    const lg = new THREE.BufferGeometry().setFromPoints(pts);
+    lg.setIndex([0, 1, 2, 3, 4, 5]);
+    dim.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: accent, transparent: true, opacity: 0.85 })));
+    const dl = tagEl('l dim', '');
+    P.dimObj = css2d(dl, x - 6, LBmm / 2, 1);
+    dim.add(P.dimObj);
+    P.dimLabel = dl;
+    P.dim = dim;
+    world.add(dim);
+    P.facing.push(dim);
+  }
+
+  // where things sit: holder nose at the tool's stickout
+  P.noseY = cut && P.hm ? cut.LB * cut.f : 0;
+  P.explodeDist = cut && P.hm ? cut.insertion + Math.max(P.hm.noseR * 0.7, cut.insertion * 0.18, 10) : 0;
+  parts = P;
+  placeParts();
+  setLabels(labelsOn);
+  fillDimLabel();
+  needsRender = true;
+}
+
+function radiusAt(pts, z) {
+  let best = 0;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const a = pts[i], b = pts[i + 1];
+    if ((z - a.z) * (z - b.z) <= 0 && Math.abs(b.z - a.z) > 1e-9) best = Math.max(best, a.r + (b.r - a.r) * ((z - a.z) / (b.z - a.z)));
+  }
+  return best;
+}
+
+function placeParts() {
+  if (!parts) return;
+  if (parts.holderGroup) parts.holderGroup.position.y = parts.noseY;
+  if (parts.cutter) parts.cutter.position.y = -explode * parts.explodeDist;
+  if (parts.dim) parts.dim.visible = parts.dimObj.visible = labelsOn && explode < 0.03;
+}
+
+function setLabels(on) {
+  labelsOn = on;
+  $('#labelsBtn').setAttribute('aria-pressed', String(on));
+  $('#labels').hidden = !on;
+  if (parts?.dim) parts.dim.visible = parts.dimObj.visible = on && explode < 0.03;
+  applyViewOffset(); camera.updateProjectionMatrix();
+  needsRender = true;
+}
+
+function sceneBox(ex) {
+  const box = new THREE.Box3();
+  if (!parts) return box;
+  const save = explode; explode = ex; placeParts();
+  world.updateMatrixWorld(true);
+  for (const g of [parts.cutter, parts.holderGroup]) if (g) box.expandByObject(g.children[0]);
+  if (parts.cutter && parts.cutter.children[2]?.isMesh) box.expandByObject(parts.cutter.children[2]);
+  explode = save; placeParts(); world.updateMatrixWorld(true);
+  return box;
+}
+
+function fitView(animate = true, resetDir = false) {
+  if (!parts) return;
+  const box = sceneBox(explodeTarget);
+  if (box.isEmpty()) return;
+  const size = box.getSize(new THREE.Vector3()), center = box.getCenter(new THREE.Vector3());
+  const W = stage.clientWidth || 600, Hh = stage.clientHeight || 400;
+  fitW = W;
+  const ctl = $('#controls');
+  const ctlOver = !ctl.hidden && getComputedStyle(ctl).position === 'absolute';
+  const top = 20, bot = ctlOver ? ctl.offsetHeight + 26 : 20, edge = 10;
+  const vfov = camera.fov * D2R;
+  const rad = Math.max(size.x, size.z) / 2 * 1.08;   // a little extra for perspective
+  // Largest scale (px per mm) where the model and every callout fit across the stage.
+  const reach = calloutReach(explodeTarget);
+  const bounds = (k) => {
+    let lo = edge + rad * k, hi = W - edge - rad * k;
+    for (const [side, a, px] of reach) {
+      if (side > 0) hi = Math.min(hi, W - edge - a * k - px); else lo = Math.max(lo, edge + a * k + px);
+    }
+    return [lo, hi];
+  };
+  const kV = Math.max(Hh - top - bot, 80) / size.y;
+  let k = kV;
+  if (bounds(k)[0] > bounds(k)[1]) {
+    let a = 0, b = kV;
+    for (let i = 0; i < 40; i++) { const m = (a + b) / 2; const [lo, hi] = bounds(m); if (lo <= hi) a = m; else b = m; }
+    k = a;
+  }
+  k = Math.max(k, 1e-4);
+  const [lo, hi] = bounds(k);
+  const X = lo <= hi ? (lo + hi) / 2 : W / 2;
+  const Y = top + (Hh - top - bot) / 2;
+  viewOff = { fx: (W / 2 - X) / W, fy: (Hh / 2 - Y) / Hh };
+  applyViewOffset();
+  const dist = Hh / (2 * k * Math.tan(vfov / 2));
+  let dir = camera.position.clone().sub(controls.target);
+  if (resetDir || dir.lengthSq() < 1e-6) dir = new THREE.Vector3(0.62, 0.3, 1);
+  dir.normalize();
+  const toP = center.clone().addScaledVector(dir, dist);
+  controls.minDistance = Math.max(size.length() * 0.15, 5);
+  controls.maxDistance = dist * 6;
+  camera.near = Math.max(dist / 200, 0.5); camera.far = dist * 20; camera.updateProjectionMatrix();
+  if (!animate || reduceMotion) {
+    controls.target.copy(center); camera.position.copy(toP); camAnim = null; needsRender = true; return;
+  }
+  camAnim = { t0: performance.now(), fromT: controls.target.clone(), toT: center, fromP: camera.position.clone(), toP };
+}
+
+/* =============================== units ============================== */
+function dispUnit(tool) { return unitPref || tool.unit; }
+function fmtLen(v, fromUnit, tool) {
+  if (!(typeof v === 'number' && isFinite(v))) return '–';
+  const u = dispUnit(tool);
+  const val = (v * MMF(fromUnit)) / MMF(u);
+  return u === 'mm' ? `${val.toFixed(2)} mm` : `${val.toFixed(4).replace(/(\.\d{3})0$/, '$1')}"`;
+}
+function fmtDia(v, fromUnit, tool) { return typeof v === 'number' && isFinite(v) && v > 0 ? '⌀ ' + fmtLen(v, fromUnit, tool) : '–'; }
+function setUnitButtons(tool) {
+  const u = tool ? dispUnit(tool) : unitPref;
+  $('#uIn').setAttribute('aria-pressed', String(u === 'in'));
+  $('#uMm').setAttribute('aria-pressed', String(u === 'mm'));
+}
+function fillDimLabel() {
+  if (!parts?.dimLabel) return;
+  const t = parts.tool;
+  parts.dimLabel.innerHTML = '<b>Stickout</b><span>' + esc(fmtLen(t.g.LB, t.unit, t)) + '</span>';
+}
+
+/* ============================== details ============================= */
+const TYPE_NAMES = { 'tap right hand': 'Tap, right hand', 'tap left hand': 'Tap, left hand', 'counter sink': 'Countersink' };
+function typeName(t) { const s = TYPE_NAMES[t] || t || 'Tool'; return s.charAt(0).toUpperCase() + s.slice(1); }
+function matName(m) {
+  if (!m || /^unspecified$/i.test(m)) return '';
+  if (/^hss$/i.test(m)) return 'HSS';
+  return m.charAt(0).toUpperCase() + m.slice(1);
+}
+
+function pnLine(pid) {
+  return pid
+    ? `<div class="pn-line"><span class="pn">${esc(pid)}</span><button class="copy" type="button" data-copy="${esc(pid)}">Copy</button></div>`
+    : `<div class="pn-line"><span class="none">No part number in the library</span></div>`;
+}
+function kv(rows) {
+  return `<dl class="kv">${rows.filter((r) => r && r[1] && r[1] !== '–').map(([k, v, txt]) =>
+    `<dt>${esc(k)}</dt><dd${txt ? ' class="txt"' : ''}>${esc(v)}</dd>`).join('')}</dl>`;
+}
+
+function renderDetails(tool) {
+  const g = tool.g, u = tool.unit, h = tool.holder;
+  const chips = [tool.type === 'holder' ? 'Holder only' : typeName(tool.type), matName(tool.mat), tool.lib.name].filter(Boolean);
+  let html = `<div class="title-row"><h2>${tool.num != null ? `<span class="mono">T${tool.num}</span>` : ''}${esc(tool.name)}</h2>
+    <div class="chips">${chips.map((c) => `<span class="chip">${esc(c)}</span>`).join('')}</div></div><div class="cards">`;
+
+  if (tool.type !== 'holder') {
+    const k = KIND[tool.type] || 'mill';
+    const rows = [
+      ['Vendor', tool.vendor, true],
+      ['Cutting diameter', fmtDia(g.DC, u, tool)],
+      ['Flute length', fmtLen(g.LCF, u, tool)],
+      ['Overall length', fmtLen(g.OAL, u, tool)],
+      ['Shank', fmtDia(g.SFDM, u, tool)],
+      ['Flutes', g.NOF ? String(g.NOF) : ''],
+    ];
+    if (num(g.RE) > 0) rows.push(['Corner radius', fmtLen(g.RE, u, tool)]);
+    if (['drill', 'spot', 'csink', 'center'].includes(k) && num(g.SIG) > 0) rows.push(['Point angle', `${+g.SIG.toFixed(1)}°`]);
+    if (num(g.TA) > 0 && ['chamfer', 'taper', 'dovetail'].includes(k)) rows.push(['Taper angle', `${+g.TA.toFixed(2)}°`]);
+    if (num(g.TP) > 0 && (k === 'tap' || k === 'thread')) rows.push(['Pitch', u === 'in' ? `${+(1 / g.TP).toFixed(1)} TPI` : `${+g.TP.toFixed(3)} mm`]);
+    html += `<article class="card"><h3>Cutter</h3>${pnLine(tool.pid)}${kv(rows)}</article>`;
+  }
+  if (h) {
+    const segs = h.s || [];
+    const H = segs.reduce((a, s) => a + num(s[0]), 0);
+    const gl = typeof h.gl === 'number' && h.gl > 0 ? h.gl : H;
+    html += `<article class="card"><h3>Holder</h3>${pnLine(h.p)}${kv([
+      ['Vendor', h.v, true],
+      ['Description', h.d, true],
+      ['Nose to gauge line', fmtLen(gl, h.u, tool)],
+      ['Nose diameter', fmtDia(segs[0] ? segs[0][1] : 0, h.u, tool)],
+      ['Largest diameter', fmtDia(Math.max(0, ...segs.map((s) => Math.max(num(s[1]), num(s[2])))), h.u, tool)],
+    ])}</article>`;
+  } else if (tool.type !== 'holder') {
+    html += `<article class="card"><h3>Holder</h3><p class="note warn">No holder is set on this tool in the library.</p></article>`;
+  }
+  if (tool.type !== 'holder') {
+    const rows = [['Stickout (nose to tip)', fmtLen(g.LB, u, tool)]];
+    if (h) {
+      const segs = h.s || [];
+      const H = segs.reduce((a, s) => a + num(s[0]), 0);
+      const glMm = (typeof h.gl === 'number' && h.gl > 0 ? h.gl : H) * MMF(h.u);
+      rows.push(['Gauge line to tip', fmtLen(num(g.LB) * MMF(u) + glMm, 'mm', tool)]);
+      const ins = (num(g.OAL) - num(g.LB));
+      if (ins > 0) rows.push(['In the holder', fmtLen(ins, u, tool)]);
+    }
+    html += `<article class="card"><h3>Assembly</h3>${kv(rows)}${tool.comment ? `<p class="note">${esc(tool.comment)}</p>` : ''}</article>`;
+  }
+  html += '</div>';
+  $('#details').innerHTML = html;
+}
+
+$('#details').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-copy]');
+  if (!b) return;
+  const text = b.getAttribute('data-copy');
+  const done = () => { b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 1400); };
+  const fallback = () => {
+    const span = b.parentElement.querySelector('.pn');
+    const r = document.createRange(); r.selectNodeContents(span);
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    b.textContent = 'Selected';
+    setTimeout(() => { b.textContent = 'Copy'; }, 1400);
+  };
+  try { navigator.clipboard.writeText(text).then(done, fallback); } catch { fallback(); }
+});
+
+/* ============================ list & search ========================= */
+let current = null, results = [], shown = 0;
+const PAGE = 250;
+const libSel = $('#lib'), q = $('#q'), list = $('#list');
+
+function fillLibraries(selectName) {
+  const total = LIBS.reduce((a, l) => a + l.tools.length, 0);
+  libSel.innerHTML = `<option value="*">All libraries (${total.toLocaleString()})</option>` +
+    LIBS.map((l, i) => `<option value="${i}">${esc(l.name)} (${l.tools.length})</option>`).join('');
+  const i = LIBS.findIndex((l) => l.name === selectName);
+  libSel.value = i >= 0 ? String(i) : '*';
+}
+
+function search() {
+  const pool = libSel.value === '*' ? LIBS.flatMap((l) => l.tools) : (LIBS[+libSel.value]?.tools || []);
+  const tokens = q.value.toLowerCase().replace(/[⌀Ø]/g, 'ø').split(/\s+/).filter(Boolean);
+  results = tokens.length ? pool.filter((t) => tokens.every((tok) => {
+    const m = /^t(\d+)$/.exec(tok);
+    if (m) return t.num === +m[1];
+    return t.hay.includes(tok);
+  })) : pool;
+  const tools = results.filter((t) => t.type !== 'holder').length, holders = results.length - tools;
+  $('#count').textContent = `${tools.toLocaleString()} tool${tools === 1 ? '' : 's'}` + (holders ? ` · ${holders} holder${holders === 1 ? '' : 's'}` : '') + (tokens.length ? ' match' : '');
+  shown = 0; list.innerHTML = '';
+  if (!results.length) { list.innerHTML = '<li class="empty">No tools match. Try a part number, a size like 1/2, or a tool number like T12.</li>'; return; }
+  renderMore();
+}
+
+function rowHTML(t) {
+  const all = libSel.value === '*';
+  const tno = t.type === 'holder' ? '<span class="tno h">Holder</span>' : `<span class="tno">${t.num != null ? 'T' + t.num : '–'}</span>`;
+  const sub = t.type === 'holder'
+    ? [t.holder?.p, t.holder?.v].filter(Boolean).join(' · ')
+    : [t.pid, t.holder?.p ? 'holder ' + t.holder.p : ''].filter(Boolean).join(' · ') || typeName(t.type);
+  return `<li><button class="row" type="button" data-key="${t.key}" aria-current="${t === current}">${tno}
+    <span><span class="t1">${esc(t.name)}</span><br><span class="t2">${esc(sub)}${all ? ' · ' + esc(t.lib.name) : ''}</span></span></button></li>`;
+}
+function renderMore() {
+  list.querySelector('.more')?.remove();
+  const next = results.slice(shown, shown + PAGE);
+  list.insertAdjacentHTML('beforeend', next.map(rowHTML).join(''));
+  shown += next.length;
+  if (shown < results.length) list.insertAdjacentHTML('beforeend', `<li class="more"><button class="btn" type="button" id="moreBtn">Show ${Math.min(PAGE, results.length - shown)} more of ${(results.length - shown).toLocaleString()}</button></li>`);
+}
+
+list.addEventListener('click', (e) => {
+  if (e.target.closest('#moreBtn')) { renderMore(); return; }
+  const b = e.target.closest('.row');
+  if (!b) return;
+  const t = findKey(b.dataset.key);
+  if (t) { select(t); closeSheet(); }
+});
+q.addEventListener('input', () => search());
+q.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && results.length) { select(results[0]); closeSheet(); }
+});
+libSel.addEventListener('change', () => { store.set('tav.lib', libSel.value === '*' ? '*' : LIBS[+libSel.value].name); search(); });
+
+function findKey(key) { for (const l of LIBS) for (const t of l.tools) if (t.key === key) return t; return null; }
+
+function select(tool, { fit = true } = {}) {
+  current = tool;
+  list.querySelectorAll('.row[aria-current="true"]').forEach((r) => r.setAttribute('aria-current', 'false'));
+  list.querySelector(`.row[data-key="${tool.key}"]`)?.setAttribute('aria-current', 'true');
+  $('#pickNo').textContent = tool.type === 'holder' ? 'Holder' : (tool.num != null ? 'T' + tool.num : '–');
+  $('#pickName').textContent = tool.name;
+  store.set('tav.tool', tool.key);
+  try { history.replaceState(null, '', '#' + tool.key); } catch { /* hash not allowed here */ }
+  setUnitButtons(tool);
+  renderDetails(tool);
+  if (renderer) {
+    explode = explodeTarget = 0;
+    $('#explode').value = 0; $('#explodeBtn').textContent = 'Explode';
+    buildAssembly(tool);
+    const canExplode = !!(parts?.cut && parts?.hm);
+    $('#explodeBtn').disabled = !canExplode; $('#explode').disabled = !canExplode;
+    fitView(false, true);
+  }
+}
+
+/* ============================== controls ============================ */
+$('#explodeBtn').addEventListener('click', () => {
+  explodeTarget = explodeTarget > 0.5 ? 0 : 1;
+  $('#explodeBtn').textContent = explodeTarget ? 'Assemble' : 'Explode';
+  if (parts?.dim) parts.dim.visible = parts.dimObj.visible = false;
+  fitView(true);
+});
+$('#explode').addEventListener('input', (e) => {
+  explode = explodeTarget = (+e.target.value) / 100;
+  $('#explodeBtn').textContent = explodeTarget > 0.5 ? 'Assemble' : 'Explode';
+  placeParts(); needsRender = true;
+});
+$('#explode').addEventListener('change', () => fitView(true));
+$('#labelsBtn').addEventListener('click', () => { setLabels(!labelsOn); store.set('tav.labels', labelsOn ? '1' : '0'); fitView(true); });
+$('#resetBtn').addEventListener('click', () => fitView(true, true));
+for (const [id, u] of [['#uIn', 'in'], ['#uMm', 'mm']]) {
+  $(id).addEventListener('click', () => {
+    unitPref = u; store.set('tav.unit', u);
+    if (current) { setUnitButtons(current); renderDetails(current); fillDimLabel(); needsRender = true; }
+  });
+}
+
+const side = $('#side');
+function openSheet() { side.classList.add('open'); setTimeout(() => q.focus({ preventScroll: true }), 60); }
+function closeSheet() { side.classList.remove('open'); }
+$('#openSheet').addEventListener('click', openSheet);
+$('#closeSheet').addEventListener('click', closeSheet);
+addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
+
+$('#openFile').addEventListener('click', () => $('#file').click());
+$('#file').addEventListener('change', async (e) => {
+  const f = e.target.files?.[0];
+  if (!f) return;
+  try {
+    const raw = JSON.parse(await f.text());
+    const lib = fromFusion(raw, f.name.replace(/\.json$/i, '') + ' (opened file)');
+    if (!lib.tools.length) throw new Error('none');
+    LIBS.unshift(lib);
+    fillLibraries(lib.name); search();
+    select(lib.tools[0]);
+    $('#source').textContent = `Opened ${f.name}: ${lib.tools.length} entries` + (lib.skipped ? `, ${lib.skipped} skipped (no cutter size or holder shape).` : '.');
+  } catch {
+    $('#source').textContent = `${f.name} isn't a Fusion tool library export. In Fusion, export the library as JSON and open that file.`;
+  }
+  e.target.value = '';
+});
+
+/* ================================ boot ============================== */
+function stageMessage(text) {
+  const m = $('#stageMsg');
+  if (text == null) { m.hidden = true; return; }
+  m.hidden = false; m.querySelector('p').textContent = text;
+}
+
+async function boot() {
+  const has3d = initScene();
+  if (!has3d) stageMessage('This browser has 3D graphics turned off, so only the tool details can be shown.');
+  try {
+    const res = await fetch('tools-data.json');
+    if (!res.ok) throw new Error(String(res.status));
+    const data = await res.json();
+    LIBS = fromCompact(data);
+    const n = LIBS.reduce((a, l) => a + l.tools.length, 0);
+    const d = data.generated ? new Date(data.generated + 'T12:00:00') : null;
+    $('#source').textContent = `${LIBS.length} Fusion libraries, ${n.toLocaleString()} entries` + (d ? `, built ${d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })}.` : '.');
+  } catch {
+    LIBS = [];
+    stageMessage('The tool data didn\'t load. Use "Open a Fusion library" in the tool list to load an exported library file.');
+    $('#count').textContent = 'No libraries loaded';
+    return;
+  }
+  if (has3d) stageMessage(null);
+  $('#controls').hidden = !has3d;
+  setLabels(labelsOn);
+  const hashKey = decodeURIComponent(location.hash.slice(1));
+  const start = findKey(hashKey) || findKey(store.get('tav.tool') || '') ||
+    LIBS.find((l) => l.name === 'End Mills')?.tools[0] || LIBS[0]?.tools[0];
+  fillLibraries(start && !hashKey ? (store.get('tav.lib') === '*' ? '' : start.lib.name) : start?.lib.name);
+  search();
+  if (start) select(start);
+  addEventListener('hashchange', () => { const t = findKey(decodeURIComponent(location.hash.slice(1))); if (t && t !== current) select(t); });
+}
+boot();
+</script>
+</body>
+</html>
