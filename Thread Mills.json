@@ -1,0 +1,1684 @@
+{
+    "data": [
+        {
+            "BMC": "carbide",
+            "GRADE": "Mill Generic",
+            "description": "Small Thread Mill (16-8 tpi/1.5-3.0 pitch) (Insert GF643007.9514)",
+            "geometry": {
+                "CSP": true,
+                "DC": 0.807,
+                "HAND": true,
+                "LB": 2.757,
+                "LCF": 2.5749999999999993,
+                "NOF": 3,
+                "NT": 1,
+                "OAL": 4.566999999999999,
+                "RE": 0,
+                "SFDM": 0.625,
+                "SIG": 0,
+                "TA": 0,
+                "TP": 0.125,
+                "TPN": 0.125,
+                "TPX": 0.125,
+                "assemblyGaugeLength": 10.5918031496063,
+                "shoulder-diameter": 0.5904936490538903,
+                "shoulder-length": 2.5749999999999993,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point",
+                "tip-diameter": 0.807,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "80159cb0-f150-4d0c-9b7f-65a844a656bb",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 199.004,
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1578496416795,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "GZ340050",
+            "product-link": "https://www.emuge.com/products/thread-mills/gigant-ic-indexable/body-10/gz340050",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.02576655501159495,
+                        "f_z": 0.005999999999999999,
+                        "guid": "8766544c-4bfd-270b-ac64-8a932e5c3609",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 3881,
+                        "n_ramp": 3881,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 819.9470432071386,
+                        "v_f": 69.85799999999999,
+                        "v_f_leadIn": 15.999999999999998,
+                        "v_f_leadOut": 15.999999999999998,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 15.999999999999998,
+                        "v_f_retract": 0,
+                        "v_f_transition": 69.85799999999999
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "Emuge"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "Mill Generic",
+            "description": "Large Thread Mill (10-4.5 tpi/2.5-5.0 pictch)(Insert GF643207.9517)",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.293,
+                "HAND": true,
+                "LB": 4.528,
+                "LCF": 4.5,
+                "NOF": 3,
+                "NT": 1,
+                "OAL": 6.889999999999999,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 0,
+                "TA": 0,
+                "TP": 0.16666699999999998,
+                "TPN": 0.16666699999999998,
+                "TPX": 0.16666699999999998,
+                "assemblyGaugeLength": 11.14851181102362,
+                "shoulder-diameter": 1.0043242880549177,
+                "shoulder-length": 4.5,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point",
+                "tip-diameter": 1.293,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "81ac9736-fe0e-4931-8bd3-0710a2aee741",
+            "holder": {
+                "description": "1.25\" End Mill Holder 2.62\" Gage Length (Cat 50)",
+                "gaugeLength": 168.161,
+                "guid": "ac5a8017-2ae0-4888-83f2-3b3a129e672d",
+                "last_modified": 1573927937889,
+                "product-id": "22947-2.62",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "b9b4b6c2-1818-4611-a0b1-d14c60661239",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 23.631,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1580998793696,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "GZ340112",
+            "product-link": "https://www.emuge.com/products/thread-mills/gigant-ic-indexable/body-12/gz340112",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.04128819157720892,
+                        "f_z": 0.006001002565516975,
+                        "guid": "8766544c-4bfd-270b-ac64-8a932e5c3609",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 2422,
+                        "n_ramp": 2422,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 819.863005603655,
+                        "v_f": 43.60328464104634,
+                        "v_f_leadIn": 15.999999999999998,
+                        "v_f_leadOut": 15.999999999999998,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 15.999999999999998,
+                        "v_f_retract": 0,
+                        "v_f_transition": 43.60328464104634
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "Emuge"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "Mill Generic",
+            "description": "Medium Thread Mill (10-6 tpi/2.5-4 pitch) (Insert GF643107.9517)",
+            "geometry": {
+                "CSP": true,
+                "DC": 0.94,
+                "HAND": true,
+                "LB": 3.5429999999999997,
+                "LCF": 3.4999999999999996,
+                "NOF": 3,
+                "NT": 1,
+                "OAL": 5.906000000000001,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 0,
+                "TA": 0,
+                "TP": 0.16666699999999998,
+                "TPN": 0.16666699999999998,
+                "TPX": 0.16666699999999998,
+                "assemblyGaugeLength": 10.16351181102362,
+                "shoulder-diameter": 0.6513242880549178,
+                "shoulder-length": 3.4999999999999996,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point",
+                "tip-diameter": 0.94,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "9f5389e4-f200-464e-a4a4-6bbe52e32a53",
+            "holder": {
+                "description": "1.25\" End Mill Holder 2.62\" Gage Length (Cat 50)",
+                "gaugeLength": 168.161,
+                "guid": "ac5a8017-2ae0-4888-83f2-3b3a129e672d",
+                "last_modified": 1573927937889,
+                "product-id": "22947-2.62",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "b9b4b6c2-1818-4611-a0b1-d14c60661239",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 23.631,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1580997293261,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "GZ340101",
+            "product-link": "https://www.emuge.com/products/thread-mills/gigant-ic-indexable/body-11/gz340101",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.030012004801920768,
+                        "f_z": 0.006,
+                        "guid": "8766544c-4bfd-270b-ac64-8a932e5c3609",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 3332,
+                        "n_ramp": 3332,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 819.97662653796,
+                        "v_f": 59.976,
+                        "v_f_leadIn": 15.999999999999998,
+                        "v_f_leadOut": 15.999999999999998,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 15.999999999999998,
+                        "v_f_retract": 0,
+                        "v_f_transition": 59.976
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "Emuge"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "Mill Generic",
+            "description": "XL Thread Mill (9-4 tpi/3-6pitch)(Insert GF643307.9518)",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.89,
+                "HAND": true,
+                "LB": 6.693000000000001,
+                "LCF": 6.693000000000001,
+                "NOF": 3,
+                "NT": 1,
+                "OAL": 9.559,
+                "SFDM": 1.585,
+                "TP": 0.25,
+                "TPN": 0.25,
+                "TPX": 0.25,
+                "assemblyGaugeLength": 15.294692913385829,
+                "shoulder-diameter": 1.4569872981077805,
+                "shoulder-length": 6.693000000000001,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point"
+            },
+            "guid": "cc2186e5-feba-4872-8d63-a05e053c86a7",
+            "holder": {
+                "description": "1.50\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "gaugeLength": 218.483,
+                "guid": "5d46f911-b58b-4a0e-acdc-a30794edeb62",
+                "last_modified": 1574022518523,
+                "product-id": "22949",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "ac469232-6a39-4a9b-95a8-6589bca4378f",
+                "segments": [
+                    {
+                        "height": 7.756,
+                        "lower-diameter": 46.052000000000014,
+                        "upper-diameter": 63.506000000000014
+                    },
+                    {
+                        "height": 72.121,
+                        "lower-diameter": 63.506000000000014,
+                        "upper-diameter": 63.506000000000014
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506000000000014,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 14.784,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "GZ340203",
+            "product-link": "https://www.emuge.com/products/GZ340203",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.060240963855422,
+                        "f_z": 0.006425702811245,
+                        "guid": "8766544c-4bfd-270b-ac64-8a932e5c3609",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 1660,
+                        "n_ramp": 1660,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 821.3693992810514,
+                        "v_f": 32,
+                        "v_f_leadIn": 16,
+                        "v_f_leadOut": 16,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 16,
+                        "v_f_transition": 32
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "Emuge"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "Mill Generic",
+            "description": "Large Thread Mill (16-10 tpi/1-1.5 pitch)(Insert GF643207.9514)",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.293,
+                "HAND": true,
+                "LB": 4.528,
+                "LCF": 4.5,
+                "NOF": 3,
+                "NT": 1,
+                "OAL": 6.890000000000001,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 0,
+                "TA": 0,
+                "TP": 0.166667,
+                "TPN": 0.166667,
+                "TPX": 0.166667,
+                "assemblyGaugeLength": 11.14851181102362,
+                "shoulder-diameter": 1.0043242880549177,
+                "shoulder-length": 4.5,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point",
+                "tip-diameter": 1.293,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "3407943d-9437-4c75-b82c-ee3d0bab2215",
+            "holder": {
+                "description": "1.25\" End Mill Holder 2.62\" Gage Length (Cat 50)",
+                "gaugeLength": 168.161,
+                "guid": "ac5a8017-2ae0-4888-83f2-3b3a129e672d",
+                "last_modified": 1573927937889,
+                "product-id": "22947-2.62",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "b9b4b6c2-1818-4611-a0b1-d14c60661239",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348000000000006,
+                        "upper-diameter": 63.50600000000001
+                    },
+                    {
+                        "height": 23.631,
+                        "lower-diameter": 63.50600000000001,
+                        "upper-diameter": 63.50600000000001
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.50600000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1607694812348,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "GZ340112",
+            "product-link": "https://www.emuge.com/products/thread-mills/gigant-ic-indexable/body-12/gz340112",
+            "reference_guid": "cc2186e5-feba-4872-8d63-a05e053c86a7",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.041288191577209,
+                        "f_z": 0.006001002565517,
+                        "guid": "8766544c-4bfd-270b-ac64-8a932e5c3609",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 2422,
+                        "n_ramp": 2422,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 819.8630056036551,
+                        "v_f": 43.603284641046336,
+                        "v_f_leadIn": 16,
+                        "v_f_leadOut": 16,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 16,
+                        "v_f_retract": 0,
+                        "v_f_transition": 43.603284641046336
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "Emuge"
+        },
+        {
+            "BMC": "carbide",
+            "description": "Solid Thread Mill - 7 tpi 3/4 Diameter",
+            "expressions": {
+                "tool_bodyLength": "2.00 in",
+                "tool_description": "'Solid Thread Mill - 7 tpi 3/4 Diameter'",
+                "tool_diameter": ".750 in",
+                "tool_fluteLength": "1.78 in",
+                "tool_material": "'carbide'",
+                "tool_number": "1",
+                "tool_numberOfFlutes": "4",
+                "tool_numberOfTeeth": "12.",
+                "tool_overallLength": "4.0 in",
+                "tool_productId": "'TM18150'",
+                "tool_productLink": "'https://www.https://carmex.com/products/milling-tools/thread-milling/mill-thread-solid-carbide/'",
+                "tool_shaftDiameter": ".750 in",
+                "tool_shoulderLength": "2.00 in",
+                "tool_threadPitch": ".14286 in",
+                "tool_unit": "'inches'",
+                "tool_vendor": "'Allied Machine'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.75,
+                "HAND": true,
+                "LB": 2,
+                "LCF": 1.78,
+                "NOF": 4,
+                "NT": 12,
+                "OAL": 4,
+                "SFDM": 0.75,
+                "TP": 0.14286,
+                "TPN": 0.14286,
+                "TPX": 0.14286,
+                "assemblyGaugeLength": 9.8348031496063,
+                "shoulder-diameter": 0.5025592216307102,
+                "shoulder-length": 2,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point"
+            },
+            "guid": "21f4f0e3-703c-4e9b-ba28-a4f4b497d531",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 199.004,
+                "guid": "a0d6d7aa-f833-43dc-a000-8230e0969bd1",
+                "last_modified": 1645026783143,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "291217f5-5e28-457a-897e-c9a6b42a8ea6",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.67400000000001,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "TM18150",
+            "product-link": "https://www.https://carmex.com/products/milling-tools/thread-milling/mill-thread-solid-carbide/",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_feedPerTooth": ".038 mm",
+                            "tool_spindleSpeed": "3070 rpm"
+                        },
+                        "f_n": 0.004343105320304018,
+                        "f_z": 0.0014960629921259845,
+                        "guid": "6ac0cbd0-5eb1-4a27-a09f-e7d9d596ddec",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 3070,
+                        "n_ramp": 3070,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 602.7930904075414,
+                        "v_f": 18.371653543307087,
+                        "v_f_leadIn": 18.371653543307087,
+                        "v_f_leadOut": 18.371653543307087,
+                        "v_f_plunge": 13.333333333333334,
+                        "v_f_ramp": 13.333333333333334,
+                        "v_f_transition": 18.371653543307087
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "Allied Machine"
+        },
+        {
+            "BMC": "carbide",
+            "description": "Solid Thread Mill - 1.5 pitch",
+            "expressions": {
+                "tool_bodyLength": "1.5 in",
+                "tool_description": "'Solid Thread Mill - 1.5 pitch'",
+                "tool_diameter": ".490 in",
+                "tool_fluteLength": "1.250 in",
+                "tool_material": "'carbide'",
+                "tool_number": "1",
+                "tool_numberOfFlutes": "4",
+                "tool_numberOfTeeth": "21",
+                "tool_overallLength": "3 in",
+                "tool_productId": "'TM18150'",
+                "tool_productLink": "'https://www.alliedmachine.com/PRODUCTS/ItemDetail.aspx?item=tm18150'",
+                "tool_shaftDiameter": ".5 in",
+                "tool_shoulderLength": "1.25 in",
+                "tool_threadPitch": "1.5 mm",
+                "tool_unit": "'millimeters'",
+                "tool_vendor": "'Allied Machine'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12.446,
+                "HAND": true,
+                "LB": 38.1,
+                "LCF": 31.75,
+                "NOF": 4,
+                "NT": 21,
+                "OAL": 76.2,
+                "SFDM": 12.7,
+                "TP": 1.5,
+                "TPN": 1.5,
+                "TPX": 1.5,
+                "assemblyGaugeLength": 237.104,
+                "shoulder-diameter": 9.847923788646684,
+                "shoulder-length": 31.75,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point"
+            },
+            "guid": "389537a7-80bf-4315-90e5-60c7d629b808",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 199.004,
+                "guid": "a0d6d7aa-f833-43dc-a000-8230e0969bd1",
+                "last_modified": 1645026783143,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "291217f5-5e28-457a-897e-c9a6b42a8ea6",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.67400000000001,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1689263779602,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "TM18150",
+            "product-link": "https://www.alliedmachine.com/PRODUCTS/ItemDetail.aspx?item=tm18150",
+            "reference_guid": "21f4f0e3-703c-4e9b-ba28-a4f4b497d531",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_feedPerTooth": ".038 mm",
+                            "tool_spindleSpeed": "3070 rpm"
+                        },
+                        "f_n": 0.110314875135722,
+                        "f_z": 0.038,
+                        "guid": "6ac0cbd0-5eb1-4a27-a09f-e7d9d596ddec",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 3070,
+                        "n_ramp": 3070,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 120.03780485139616,
+                        "v_f": 466.64,
+                        "v_f_leadIn": 466.64,
+                        "v_f_leadOut": 466.64,
+                        "v_f_plunge": 338.66666666666663,
+                        "v_f_ramp": 338.66666666666663,
+                        "v_f_transition": 466.64
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "millimeters",
+            "vendor": "Allied Machine"
+        },
+        {
+            "BMC": "carbide",
+            "description": "ACME Thread Mill - UNC 5/8\" -8-3xDoD2=.425",
+            "expressions": {
+                "tool_bodyLength": "2.25 in",
+                "tool_clockwise": "false",
+                "tool_description": "'ACME Thread Mill - UNC 5/8\" -8-3xDoD2=.425'",
+                "tool_diameter": ".425 in",
+                "tool_fluteLength": ".125 in",
+                "tool_material": "'carbide'",
+                "tool_number": "1",
+                "tool_numberOfFlutes": "4",
+                "tool_overallLength": "3.518 in",
+                "tool_productId": "'S1LC50042L125-I8ACME-2GVTH'",
+                "tool_shaftDiameter": ".5 in",
+                "tool_shoulderLength": "1.275 in",
+                "tool_threadPitch": ".125 in",
+                "tool_threadProfileAngle": "60.5 degrees",
+                "tool_vendor": "'Vargus - Vardex'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.425,
+                "HAND": false,
+                "LB": 2.25,
+                "LCF": 0.125,
+                "NOF": 4,
+                "NT": 1,
+                "OAL": 3.518,
+                "SFDM": 0.5,
+                "TP": 0.125,
+                "TPN": 0.125,
+                "TPX": 0.125,
+                "assemblyGaugeLength": 10.0848031496063,
+                "shoulder-diameter": 0.2106589600284349,
+                "shoulder-length": 1.275,
+                "thread-profile-angle": 60.5,
+                "thread-tip-type": "point"
+            },
+            "guid": "c3ec3259-ae82-447d-94e6-fc31fc465287",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 199.004,
+                "guid": "a0d6d7aa-f833-43dc-a000-8230e0969bd1",
+                "last_modified": 1645026783143,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "291217f5-5e28-457a-897e-c9a6b42a8ea6",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.67400000000001,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1708604065454,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "S1LC50042L125-I8ACME-2GVTH",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'tool'",
+                            "tool_feedCutting": "28 inpm",
+                            "tool_feedPlunge": "28 inpm",
+                            "tool_feedRamp": "28 inpm",
+                            "tool_spindleSpeed": "3590 rpm"
+                        },
+                        "f_n": 0.007799442896935932,
+                        "f_z": 0.001949860724233983,
+                        "guid": "95a803c6-7c2e-4cb8-bb39-bc2a61f220f6",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 3590,
+                        "n_ramp": 3590,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 399.4404159345522,
+                        "v_f": 28,
+                        "v_f_leadIn": 28,
+                        "v_f_leadOut": 28,
+                        "v_f_plunge": 28,
+                        "v_f_ramp": 28,
+                        "v_f_transition": 28
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "Vargus - Vardex"
+        },
+        {
+            "BMC": "carbide",
+            "description": "OSG 12 TPI SOLID CARBIDE THREAD MILL ",
+            "expressions": {
+                "tool_bodyLength": "3.25 in",
+                "tool_description": "'OSG 12 TPI SOLID CARBIDE THREAD MILL '",
+                "tool_diameter": ".736 in",
+                "tool_fluteLength": "2.2 in",
+                "tool_material": "'carbide'",
+                "tool_number": "1",
+                "tool_numberOfFlutes": "6",
+                "tool_numberOfTeeth": "26",
+                "tool_overallLength": "6 in",
+                "tool_productId": "'1-12 5FL A BRAND AT1 EgiAs - EDP: 1662502817'",
+                "tool_productLink": "'https://osgtool.com/1662502817/'",
+                "tool_shaftDiameter": ".75 in",
+                "tool_shoulderLength": "2.3334 in",
+                "tool_threadPitch": "(1/12) in",
+                "tool_threadTipType": "'point'",
+                "tool_vendor": "'OSG - DYKEHOUSE'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.736,
+                "HAND": true,
+                "LB": 3.25,
+                "LCF": 2.2,
+                "NOF": 6,
+                "NT": 26,
+                "OAL": 6,
+                "SFDM": 0.75,
+                "TP": 0.08333333333333333,
+                "assemblyGaugeLength": 11.24972440944882,
+                "shoulder-diameter": 0.5916624327025936,
+                "shoulder-length": 2.3334,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point"
+            },
+            "guid": "f5611029-5dcd-4209-b173-fd6a2637bfb9",
+            "holder": {
+                "description": "3/4\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "expressions": {
+                    "tool_holderGaugeLength": "segment_1_height + segment_2_height + segment_3_height + segment_4_height + segment_5_height + segment_6_height + segment_7_height + segment_8_height + segment_9_height + segment_10_height + segment_11_height + segment_12_height + segment_13_height"
+                },
+                "gaugeLength": 203.193,
+                "guid": "9afaabbc-fce8-4891-9a55-adfd5387401c",
+                "last_modified": 1624531952987,
+                "product-id": "22941",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "4c91e86f-992f-4e2c-957e-5962c5d3cdea",
+                "segments": [
+                    {
+                        "height": 13.344,
+                        "lower-diameter": 29.46,
+                        "upper-diameter": 44.462
+                    },
+                    {
+                        "height": 36.404,
+                        "lower-diameter": 44.462,
+                        "upper-diameter": 44.462
+                    },
+                    {
+                        "height": 16.845,
+                        "lower-diameter": 44.462,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1768148603762,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "1-12 5FL A BRAND AT1 EgiAs - EDP: 1662502817",
+            "product-link": "https://osgtool.com/1662502817/",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_feedPerTooth": ".001 in",
+                            "tool_feedPlunge": "50 inpm",
+                            "tool_feedRamp": "12 inpm",
+                            "tool_spindleSpeed": "2000 rpm"
+                        },
+                        "f_n": 0.02499999999999999,
+                        "f_z": 0.001,
+                        "guid": "01781445-5db0-461a-b9fa-2c21a84bf2e1",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 2000,
+                        "n_ramp": 2000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 385.368698840348,
+                        "v_f": 12.000000000000004,
+                        "v_f_leadIn": 12.000000000000004,
+                        "v_f_leadOut": 12.000000000000004,
+                        "v_f_plunge": 50,
+                        "v_f_ramp": 12,
+                        "v_f_transition": 12.000000000000004
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "OSG - DYKEHOUSE"
+        },
+        {
+            "BMC": "ti coated",
+            "description": "Vardex Screwed Shank Deep Hole Indexable Thread Milling Holder  4-6 pitch | 4-6 tpi",
+            "expressions": {
+                "holder_description": "'Kennametal Hydro Chuck - 1.25 dia'",
+                "tool_bodyLength": "8 in",
+                "tool_description": "'Vardex Screwed Shank Deep Hole Indexable Thread Milling Holder  4-6 pitch | 4-6 tpi'",
+                "tool_diameter": "36.5 mm",
+                "tool_fluteLength": "16mm",
+                "tool_material": "'ti coated'",
+                "tool_maximumThreadPitch": "16mm",
+                "tool_minimumThreadPitch": "4mm",
+                "tool_number": "1",
+                "tool_numberOfFlutes": "3",
+                "tool_numberOfTeeth": "1",
+                "tool_overallLength": "11 in",
+                "tool_productId": "'TM3SC-D36-M16-3U'",
+                "tool_productLink": "'https://www.cutwel.co.uk/tm3sc-d36-m16-3u-screwed-shank-deep-hole-indexable-thread-milling-holder-u-style-vardex?srsltid=AfmBOooHkjvGjnqb3I5DO_0vYCJRxHVh0REQBoIjNALKYTmH5vVNtq6I'",
+                "tool_shaftDiameter": "1.2450 in",
+                "tool_shoulderLength": "16mm",
+                "tool_threadTipType": "'point'",
+                "tool_vendor": "'Vargus'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 1.437007874015748,
+                "HAND": true,
+                "LB": 8,
+                "LCF": 0.6299212598425197,
+                "NOF": 3,
+                "NT": 1,
+                "OAL": 11,
+                "SFDM": 1.245,
+                "TPN": 0.15748031496062992,
+                "TPX": 0.6299212598425197,
+                "assemblyGaugeLength": 11.131889763779528,
+                "shoulder-diameter": 0.345952247200707,
+                "shoulder-length": 0.6299212598425197,
+                "thread-profile-angle": 60,
+                "thread-tip-type": "point"
+            },
+            "guid": "896edb8b-d506-49c5-ac1d-28d9a7402779",
+            "holder": {
+                "description": "Kennametal Hydro Chuck - 1.25 dia",
+                "expressions": {
+                    "tool_description": "'Kennametal Hydro Chuck - 1.25 dia'",
+                    "tool_holderGaugeLength": "segment_1_height + segment_2_height + segment_3_height + segment_4_height + segment_5_height + segment_6_height + segment_7_height + segment_8_height + segment_9_height + segment_10_height + segment_11_height"
+                },
+                "gaugeLength": 79.55,
+                "guid": "15fe925c-1aac-4e4f-995d-363f1539251e",
+                "product-id": "CV50HC100462",
+                "product-link": "",
+                "segments": [
+                    {
+                        "height": 9,
+                        "lower-diameter": 70,
+                        "upper-diameter": 80
+                    },
+                    {
+                        "height": 34.5,
+                        "lower-diameter": 80,
+                        "upper-diameter": 80
+                    },
+                    {
+                        "height": 17,
+                        "lower-diameter": 70,
+                        "upper-diameter": 70
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Erickson"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "TM3SC-D36-M16-3U",
+            "product-link": "https://www.cutwel.co.uk/tm3sc-d36-m16-3u-screwed-shank-deep-hole-indexable-thread-milling-holder-u-style-vardex?srsltid=AfmBOooHkjvGjnqb3I5DO_0vYCJRxHVh0REQBoIjNALKYTmH5vVNtq6I",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_feedCutting": "15 inpm",
+                            "tool_feedPlunge": "50 inpm",
+                            "tool_feedRamp": "15 inpm",
+                            "tool_spindleSpeed": "850 rpm"
+                        },
+                        "f_n": 0.0588235294117647,
+                        "f_z": 0.00588235294117647,
+                        "guid": "e93f6517-faa8-48ad-a811-5d811b8aac17",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 850,
+                        "n_ramp": 850,
+                        "name": "A36 Steel",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 319.776614427898,
+                        "v_f": 15,
+                        "v_f_leadIn": 15,
+                        "v_f_leadOut": 15,
+                        "v_f_plunge": 50,
+                        "v_f_ramp": 15,
+                        "v_f_transition": 15
+                    }
+                ]
+            },
+            "type": "thread mill",
+            "unit": "inches",
+            "vendor": "Vargus"
+        }
+    ],
+    "version": 36
+}

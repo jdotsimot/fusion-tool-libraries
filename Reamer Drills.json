@@ -1,0 +1,1536 @@
+{
+    "data": [
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "20mm Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 20,
+                "HAND": true,
+                "LB": 80,
+                "LCF": 55,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 131,
+                "RE": 0,
+                "SFDM": 20,
+                "SIG": 140,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 79,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "0c7647dd-c65d-4777-aa62-3973a6771431",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575403139220,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A20000",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4144613",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.16933333333333334,
+                        "f_z": 0,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 1500,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 94.2477796076938,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 254,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 381
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "millimeters",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "5/8\" Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 0.625,
+                "HAND": true,
+                "LB": 2.6378,
+                "LCF": 1.7716499999999995,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 4.527559999999999,
+                "RE": 0,
+                "SFDM": 0.6299210000000001,
+                "SIG": 140,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 2.5590599999999992,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "715b3375-4680-437f-adc3-3b0fce5f685e",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575401631316,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A15875",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4144493",
+            "reference_guid": "ed9a3f90-f463-46ee-ba09-c5bdcae9ded4",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.006857142857142856,
+                        "f_z": 0,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 1750,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 286.34308040531965,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 11.999999999999998,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 15
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "12mm Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 12,
+                "HAND": true,
+                "LB": 56,
+                "LCF": 40,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 102,
+                "RE": 0,
+                "SFDM": 12,
+                "SIG": 140,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 55,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "ae37c8a8-f482-4f2b-9799-e5b0fb9056b0",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575402862544,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A12000",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4144447",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.1905,
+                        "f_z": 0,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 2000,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 75.39822368615503,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 381,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 381
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "millimeters",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "8mm Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 8,
+                "HAND": true,
+                "LB": 48.260000000000005,
+                "LCF": 44.45,
+                "NOF": 2,
+                "OAL": 79,
+                "SFDM": 8,
+                "SIG": 140,
+                "shoulder-length": 45
+            },
+            "guid": "b543f076-de7b-402d-a56e-76e0842507bc",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674000000000003,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A08000",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4143985",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.1524,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 2000,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "v_c": 50.26548245743672,
+                        "v_f_plunge": 304.79999999999995,
+                        "v_f_retract": 381
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "millimeters",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "3/8\" Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 0.37499999999999994,
+                "HAND": true,
+                "LB": 1.968503937007874,
+                "LCF": 1.3779527559055118,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 3.5039370078740157,
+                "RE": 0,
+                "SFDM": 0.3937007874015748,
+                "SIG": 140,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 1.8503937007874016,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "c64a86b1-065d-4358-a790-f427bd8bc00e",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575400994202,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A09525",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4144006",
+            "reference_guid": "cb9ae9a3-9686-41c3-a19e-04134f0d7380",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.006,
+                        "f_z": 0,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 2500,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 245.43692606170256,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 15,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 15
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "5/16\" Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 0.3125,
+                "HAND": true,
+                "LB": 1.9,
+                "LCF": 1.75,
+                "NOF": 2,
+                "OAL": 3.110236220472441,
+                "SFDM": 0.31496062992126,
+                "SIG": 140,
+                "shoulder-length": 1.85
+            },
+            "guid": "cb9ae9a3-9686-41c3-a19e-04134f0d7380",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674000000000003,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A07938",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4143984",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.006,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 2000,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "v_c": 163.62461737446844,
+                        "v_f_plunge": 11.999999999999998,
+                        "v_f_retract": 15.000000000000004
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "1/2\" Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 0.49999999999999994,
+                "HAND": true,
+                "LB": 2.440944881889764,
+                "LCF": 1.6929133858267715,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 4.21259842519685,
+                "RE": 0,
+                "SFDM": 0.5511811023622047,
+                "SIG": 140,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 2.3622047244094486,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "cdc4f067-b846-43e4-a729-493a12cb91b5",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575401428805,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A12700",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4144455",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.0075,
+                        "f_z": 0,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 2000,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 261.79938779914943,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 15,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 15
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "10mm Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 10,
+                "HAND": true,
+                "LB": 48.260000000000005,
+                "LCF": 44.45,
+                "NOF": 2,
+                "OAL": 89.00007599999999,
+                "SFDM": 10,
+                "SIG": 140,
+                "shoulder-length": 46.999906
+            },
+            "guid": "dfb3f733-5283-4394-9c14-67ea7184784e",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.67400000000001,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A10000",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4144172",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.1524,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 2500,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "v_c": 78.53981633974482,
+                        "v_f_plunge": 381,
+                        "v_f_retract": 381
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "millimeters",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "3/4\" Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 0.7499999999999999,
+                "HAND": true,
+                "LB": 3.149606299212598,
+                "LCF": 2.1653543307086616,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 5.15748031496063,
+                "RE": 0,
+                "SFDM": 0.7874015748031495,
+                "SIG": 140,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 3.1102362204724407,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "ed9a3f90-f463-46ee-ba09-c5bdcae9ded4",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575401716461,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A19050",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4144603",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.006666666666666667,
+                        "f_z": 0,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 1500,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 294.52431127404304,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 10,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 15
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Widia"
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "generic",
+            "description": "16mm Reamer Drill",
+            "geometry": {
+                "CSP": false,
+                "DC": 16,
+                "HAND": true,
+                "LB": 66,
+                "LCF": 45,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 115,
+                "RE": 0,
+                "SFDM": 16,
+                "SIG": 140,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 65,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "faf85e61-3b9b-422c-bef0-57eac049c44a",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575403147672,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "VDS201A16000",
+            "product-link": "https://www.widia.com/en/products/24019771/24064245/46993284/100006847.html?orderNumber=4144495",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.1905,
+                        "f_z": 0,
+                        "guid": "46165895-4d5b-a14d-3b20-e89d87c04c6e",
+                        "n": 2000,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 100.53096491487338,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 381,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 381
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "millimeters",
+            "vendor": "Widia"
+        }
+    ],
+    "version": 13
+}

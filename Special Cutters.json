@@ -1,0 +1,3400 @@
+{
+    "data": [
+        {
+            "BMC": "hss",
+            "GRADE": "Mill Generic",
+            "description": "1-3/8\" Dovetail Cutter",
+            "geometry": {
+                "CSP": false,
+                "DC": 1.3749999999999998,
+                "HAND": true,
+                "LB": 1.25,
+                "LCF": 0.37499999999999994,
+                "NOF": 10,
+                "NT": 0,
+                "OAL": 2.8749999999999996,
+                "RE": 0,
+                "SFDM": 0.625,
+                "SIG": 0,
+                "TA": 45,
+                "TP": 0,
+                "assemblyGaugeLength": 9.084803149606298,
+                "shoulder-diameter": 0.625,
+                "shoulder-length": 0.37499999999999994,
+                "thread-profile-angle": 0,
+                "tip-diameter": 1.3749999999999998,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "22b10d9f-bfe5-4c16-9336-caddb628d5a9",
+            "holder": {
+                "description": "ER32 Collet Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 199.004,
+                "guid": "93784575-acef-4206-aefa-a695544f4254",
+                "last_modified": 1573932339463,
+                "product-id": "22311",
+                "product-link": "https://www.techniksusa.com/product/cnc-machine-tools-cat-50-precision-er-tool-holders/",
+                "reference_guid": "38b82367-5de2-4beb-b1b9-01ba009fde14",
+                "segments": [
+                    {
+                        "height": 3.5,
+                        "lower-diameter": 40,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 20,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 1.3,
+                        "lower-diameter": 40,
+                        "upper-diameter": "37"
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 37,
+                        "upper-diameter": 37
+                    },
+                    {
+                        "height": 24.674,
+                        "lower-diameter": 50,
+                        "upper-diameter": 50
+                    },
+                    {
+                        "height": 9.93,
+                        "lower-diameter": 50,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1585752154333,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "AV4276114",
+            "product-link": "https://www.keocutters.com/product/76114/",
+            "shaft": {
+                "guid": "017180a3-cd35-482e-8cb6-0484ac7f64c7",
+                "segments": [
+                    {
+                        "height": 0.562,
+                        "lower-diameter": 0.562,
+                        "upper-diameter": 0.562
+                    },
+                    {
+                        "height": "0.625",
+                        "lower-diameter": "0.625",
+                        "upper-diameter": "0.625"
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.45045045045045046,
+                        "f_z": 0.003,
+                        "guid": "6b3e4eb2-483d-3fe2-3944-aa9355df1e25",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 222,
+                        "n_ramp": 222,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 79.91426312569034,
+                        "v_f": 6.66,
+                        "v_f_leadIn": 6.66,
+                        "v_f_leadOut": 6.66,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 6.6,
+                        "v_f_retract": 0,
+                        "v_f_transition": 6.66
+                    }
+                ]
+            },
+            "type": "dovetail mill",
+            "unit": "inches",
+            "vendor": "Keo"
+        },
+        {
+            "BMC": "hss",
+            "description": ".489 DIA WITH A 5 DEGREE TAPER",
+            "geometry": {
+                "CSP": false,
+                "DC": 0.489,
+                "HAND": true,
+                "LB": 2,
+                "LCF": 1.25,
+                "NOF": 4,
+                "OAL": 2.5,
+                "RE": 0.062,
+                "SFDM": 0.625,
+                "TA": 5,
+                "assemblyGaugeLength": 9.999724409448818,
+                "shoulder-diameter": 0.7514659905777721,
+                "shoulder-length": 1.5
+            },
+            "guid": "9565a5d7-57dc-4c6c-a299-69ec403e3c16",
+            "holder": {
+                "description": "5/8\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 203.193,
+                "guid": "4c91e86f-992f-4e2c-957e-5962c5d3cdea",
+                "last_modified": 1591611672538,
+                "product-id": "",
+                "product-link": "",
+                "reference_guid": "d84541c5-ec3d-4c1d-b935-6d1e4e062d54",
+                "segments": [
+                    {
+                        "height": 13.344,
+                        "lower-diameter": 29.46,
+                        "upper-diameter": 44.462
+                    },
+                    {
+                        "height": 36.404,
+                        "lower-diameter": 44.462,
+                        "upper-diameter": 44.462
+                    },
+                    {
+                        "height": 16.845000000000002,
+                        "lower-diameter": 44.462,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": ""
+            },
+            "last_modified": 1601547345597,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.016666666666667,
+                        "f_z": 0.004166666666667,
+                        "guid": "b9b1028e-2e48-40bd-b4a7-b11e5b0c82d1",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 1200,
+                        "n_ramp": 1200,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "stepdown": 0.06,
+                        "tool-coolant": "flood",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 153.62388076054086,
+                        "v_f": 20,
+                        "v_f_leadIn": 20,
+                        "v_f_leadOut": 20,
+                        "v_f_plunge": 20,
+                        "v_f_ramp": 20,
+                        "v_f_transition": 20
+                    }
+                ]
+            },
+            "tapered-type": "tapered_bull_nose",
+            "type": "tapered mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "1/8\" RADIUS CUTTER - USE TOOL LENGTH WEAR - START .25\" HIGH AND ADJUST ",
+            "expressions": {
+                "tool_description": "'1/8\" RADIUS CUTTER - USE TOOL LENGTH WEAR - START .25\" HIGH AND ADJUST '"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.228,
+                "HAND": true,
+                "LB": 1.5,
+                "LCF": 0.3,
+                "NOF": 4,
+                "OAL": 2.5,
+                "RE": 0.125,
+                "SFDM": 0.5,
+                "assemblyGaugeLength": 9.49688976377953,
+                "shoulder-diameter": 0.478,
+                "shoulder-length": 1,
+                "tip-length": 0.05
+            },
+            "guid": "d181386d-2f06-4cbf-af82-beaa10a082d3",
+            "holder": {
+                "description": "1/2\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 203.121,
+                "guid": "49cb7fe9-813d-4859-8423-9a6619d2dcb6",
+                "last_modified": 1591611632175,
+                "product-id": "22937",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "08659724-2e16-4b78-a4f9-eb0946307995",
+                "segments": [
+                    {
+                        "height": 10.458,
+                        "lower-diameter": 19.459,
+                        "upper-diameter": 31.75
+                    },
+                    {
+                        "height": 42.49,
+                        "lower-diameter": 31.75,
+                        "upper-diameter": 31.75
+                    },
+                    {
+                        "height": 13.573,
+                        "lower-diameter": 31.75,
+                        "upper-diameter": 52.463
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.021333333333333336,
+                        "f_z": 0.008000000000000005,
+                        "guid": "6071faad-9458-4d81-aff0-0f2bdcd490e9",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 625,
+                        "n_ramp": 500.00000000000017,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 37.30641276137879,
+                        "v_f": 20.00000000000001,
+                        "v_f_leadIn": 20.00000000000001,
+                        "v_f_leadOut": 20.00000000000001,
+                        "v_f_plunge": 13.333333333333336,
+                        "v_f_ramp": 20,
+                        "v_f_transition": 20.00000000000001
+                    }
+                ]
+            },
+            "type": "radius mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "carbide",
+            "description": "Heule BSF-D-1100/050-13.5   .709 DIA SPOTFACE",
+            "geometry": {
+                "CSP": false,
+                "DC": 10.9,
+                "HAND": true,
+                "LB": 120.60000000000002,
+                "LCF": 9.73,
+                "NOF": 1,
+                "OAL": 146,
+                "SFDM": 25,
+                "assemblyGaugeLength": 120.60000000000002,
+                "shoulder-length": 22.5
+            },
+            "guid": "a8ccdcfe-2498-401e-81ec-f403733f11d9",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "BSF-D-1100/050-13.5              BSF-M-D-1A-4.5",
+            "product-link": "https://www.heuletool.com/media/catalogs/Heule_Catalog_2018_BSF_web.pdf",
+            "shaft": {
+                "segments": [
+                    {
+                        "height": 54,
+                        "lower-diameter": 10.9,
+                        "upper-diameter": 10.9
+                    },
+                    {
+                        "height": 13.4874,
+                        "lower-diameter": 24.003,
+                        "upper-diameter": 24.003
+                    },
+                    {
+                        "height": 56.00700000000001,
+                        "lower-diameter": 25,
+                        "upper-diameter": 25
+                    }
+                ],
+                "type": "shaft"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.042935830212235,
+                        "f_z": 0.050736579275905,
+                        "guid": "48fe0fd0-545f-4faa-917c-04ffd3a24680",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 1602,
+                        "name": "Default preset",
+                        "tool-coolant": "disabled",
+                        "v_c": 54.85786259845426,
+                        "v_f": 81.27999999999999,
+                        "v_f_leadIn": 81.27999999999999,
+                        "v_f_leadOut": 81.27999999999999,
+                        "v_f_plunge": 68.78320000000001,
+                        "v_f_ramp": 2539.9999999999995,
+                        "v_f_transition": 81.27999999999999
+                    }
+                ]
+            },
+            "type": "boring bar",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "carbide",
+            "description": "Heule BSF-E-1300/050-15.0  .787 DIA SPOTFACE",
+            "geometry": {
+                "CSP": false,
+                "DC": 12.9,
+                "HAND": true,
+                "LB": 124.841,
+                "LCF": 11.4,
+                "NOF": 1,
+                "OAL": 150.241,
+                "SFDM": 25,
+                "assemblyGaugeLength": 124.841,
+                "shoulder-length": 26.75000000000001
+            },
+            "guid": "ef061299-549d-4c63-9036-c4215857bbaa",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "BSF-E-1300/050-15.0              BSF-M-E-1A-5.0",
+            "product-link": "https://www.heuletool.com/media/catalogs/Heule_Catalog_2018_BSF_web.pdf",
+            "shaft": {
+                "segments": [
+                    {
+                        "height": 54,
+                        "lower-diameter": 12.9,
+                        "upper-diameter": 12.9
+                    },
+                    {
+                        "height": 13.4874,
+                        "lower-diameter": 24.003,
+                        "upper-diameter": 24.003
+                    },
+                    {
+                        "height": 56.00700000000001,
+                        "lower-diameter": 25,
+                        "upper-diameter": 25
+                    }
+                ],
+                "type": "shaft"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.0508,
+                        "f_z": 0.0508,
+                        "guid": "48fe0fd0-545f-4faa-917c-04ffd3a24680",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 1354,
+                        "name": "Default preset",
+                        "tool-coolant": "disabled",
+                        "v_c": 54.872942243191474,
+                        "v_f": 68.78320000000001,
+                        "v_f_leadIn": 68.78320000000001,
+                        "v_f_leadOut": 68.78320000000001,
+                        "v_f_plunge": 68.78320000000001,
+                        "v_f_ramp": 2539.9999999999995,
+                        "v_f_transition": 68.78320000000001
+                    }
+                ]
+            },
+            "type": "boring bar",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "carbide",
+            "description": "Heule BSF-C-0900/050-9.5   .591 DIA SPOTFACE",
+            "geometry": {
+                "CSP": false,
+                "DC": 8.9,
+                "HAND": true,
+                "LB": 118.35000000000002,
+                "LCF": 8.65,
+                "NOF": 1,
+                "OAL": 143.75,
+                "SFDM": 25,
+                "assemblyGaugeLength": 118.35000000000002,
+                "shoulder-length": 20.25
+            },
+            "guid": "ca794f80-48f8-4c89-be01-18779ef7f1ba",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "BSF-C-0900/050-9.5              BSF-M-C-1A-5.5",
+            "product-link": "https://www.heuletool.com/media/catalogs/Heule_Catalog_2018_BSF_web.pdf",
+            "shaft": {
+                "segments": [
+                    {
+                        "height": 54.25000000000002,
+                        "lower-diameter": 8.9,
+                        "upper-diameter": 8.9
+                    },
+                    {
+                        "height": 13.4874,
+                        "lower-diameter": 24.003,
+                        "upper-diameter": 24.003
+                    },
+                    {
+                        "height": 56.00700000000001,
+                        "lower-diameter": 25,
+                        "upper-diameter": 25
+                    }
+                ],
+                "type": "shaft"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.035057696228338,
+                        "f_z": 0.049194699286442,
+                        "guid": "48fe0fd0-545f-4faa-917c-04ffd3a24680",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 1962,
+                        "name": "Default preset",
+                        "tool-coolant": "disabled",
+                        "v_c": 54.85786259845426,
+                        "v_f": 96.52,
+                        "v_f_leadIn": 96.52,
+                        "v_f_leadOut": 96.52,
+                        "v_f_plunge": 68.78320000000001,
+                        "v_f_ramp": 2539.9999999999995,
+                        "v_f_transition": 96.52
+                    }
+                ]
+            },
+            "type": "boring bar",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "",
+            "expressions": {
+                "tool_lengthOffset": "1",
+                "tool_number": "1"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3.95,
+                "HAND": true,
+                "LB": 1.515,
+                "LCF": 1.515,
+                "NOF": 1,
+                "OAL": 1.515,
+                "assemblyGaugeLength": 12.170511811023625,
+                "profile": [
+                    {
+                        "end": [
+                            0,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.78,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.78,
+                            0.89
+                        ]
+                    },
+                    {
+                        "end": [
+                            1.975,
+                            0.89
+                        ]
+                    },
+                    {
+                        "end": [
+                            1.975,
+                            1.515
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            1.515
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            0.89
+                        ]
+                    }
+                ],
+                "tip-offset": 0.89
+            },
+            "guid": "bb4668ff-37e7-4e9c-8608-8a90276f5037",
+            "holder": {
+                "_document_tool_id": 2,
+                "_document_tool_reference_guid": "d4f62f5a-4993-4b0d-9b47-53584646fffb",
+                "description": "CT50 - ARBOR",
+                "gaugeLength": 270.65,
+                "guid": "{00000000-0000-0000-0000-000000000002}",
+                "product-id": "",
+                "product-link": "",
+                "segments": [
+                    {
+                        "height": 135,
+                        "lower-diameter": 39.5,
+                        "upper-diameter": 39.5
+                    },
+                    {
+                        "height": 15,
+                        "lower-diameter": 70,
+                        "upper-diameter": 70
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": ""
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0,
+                        "f_z": 0,
+                        "guid": "d20adf9d-4af9-b61a-d33a-569104388e0b",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 0,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 0,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 0,
+                        "v_f_ramp": 0,
+                        "v_f_transition": 0
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "SAE #4 PORT TOOL  -  7/16 - 20",
+            "expressions": {
+                "tool_description": "'SAE #4 PORT TOOL  -  7/16 - 20'",
+                "tool_fluteLength": ".562 in",
+                "tool_overallLength": "4.75 in"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.828,
+                "HAND": true,
+                "LB": 1.65,
+                "LCF": 0.562,
+                "NOF": 1,
+                "OAL": 4.75,
+                "assemblyGaugeLength": 9.646889763779528,
+                "profile": [
+                    {
+                        "end": [
+                            0,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.195,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.195,
+                            0.47
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.230303483579052,
+                            0.562
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.414,
+                            0.562
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.414,
+                            1.65
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            1.65
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "0ba24780-6348-4255-bb84-803820393c77",
+            "holder": {
+                "description": "1/2\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 203.12100000000004,
+                "guid": "49cb7fe9-813d-4859-8423-9a6619d2dcb6",
+                "last_modified": 1591611632175,
+                "product-id": "22937",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "08659724-2e16-4b78-a4f9-eb0946307995",
+                "segments": [
+                    {
+                        "height": 10.458,
+                        "lower-diameter": 19.45900000000001,
+                        "upper-diameter": 31.75000000000001
+                    },
+                    {
+                        "height": 42.49,
+                        "lower-diameter": 31.75000000000001,
+                        "upper-diameter": 31.75000000000001
+                    },
+                    {
+                        "height": 13.573,
+                        "lower-diameter": 31.75000000000001,
+                        "upper-diameter": 52.463
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1671045554253,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 0,
+                "length-offset": 0,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 0,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "shaft": {
+                "segments": [
+                    {
+                        "height": 5,
+                        "lower-diameter": 0.5,
+                        "upper-diameter": 0.5
+                    }
+                ],
+                "type": "shaft"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "expressions": {
+                            "tool_coolant": "'flood'",
+                            "tool_feedCutting": "2 inpm",
+                            "tool_feedPlunge": "2 inpm",
+                            "tool_spindleSpeed": "200 rpm"
+                        },
+                        "f_n": 0.01,
+                        "f_z": 0.01,
+                        "guid": "7082c132-4e07-c8a5-d70c-3d85f715ebdc",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 200,
+                        "n_ramp": 200,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 43.35397861953916,
+                        "v_f": 2,
+                        "v_f_leadIn": 2,
+                        "v_f_leadOut": 2,
+                        "v_f_plunge": 2,
+                        "v_f_ramp": 0,
+                        "v_f_transition": 2
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "SAE #2 PORT TOOL  -  5/16 - 24",
+            "geometry": {
+                "CSP": false,
+                "DC": 0.69,
+                "HAND": true,
+                "LB": 1.15,
+                "LCF": 0.468,
+                "NOF": 1,
+                "OAL": 1.15,
+                "assemblyGaugeLength": 9.146889763779528,
+                "profile": [
+                    {
+                        "end": [
+                            0,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.136,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.136,
+                            0.4
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.161992550094512,
+                            0.468
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.345,
+                            0.468
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.345,
+                            1.15
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            1.15
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "830eef73-8263-44ac-b42e-c8d828c70f78",
+            "holder": {
+                "description": "1/2\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 203.12100000000004,
+                "guid": "49cb7fe9-813d-4859-8423-9a6619d2dcb6",
+                "last_modified": 1591611632175,
+                "product-id": "22937",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "08659724-2e16-4b78-a4f9-eb0946307995",
+                "segments": [
+                    {
+                        "height": 10.458,
+                        "lower-diameter": 19.45900000000001,
+                        "upper-diameter": 31.75000000000001
+                    },
+                    {
+                        "height": 42.49,
+                        "lower-diameter": 31.75000000000001,
+                        "upper-diameter": 31.75000000000001
+                    },
+                    {
+                        "height": 13.573,
+                        "lower-diameter": 31.75000000000001,
+                        "upper-diameter": 52.463
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.008,
+                        "f_z": 0.008,
+                        "guid": "cee2e9eb-471f-fb64-e0ce-39bbf87d4201",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 250.00000000000003,
+                        "n_ramp": 250.00000000000003,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 45.16039439535327,
+                        "v_f": 2,
+                        "v_f_leadIn": 2,
+                        "v_f_leadOut": 2,
+                        "v_f_plunge": 2,
+                        "v_f_ramp": 2,
+                        "v_f_transition": 2
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "SAE #6 PORT TOOL  -  9/16 - 18",
+            "expressions": {
+                "tool_bodyLength": "1.5 in",
+                "tool_description": "'SAE #6 PORT TOOL  -  9/16 - 18'",
+                "tool_fluteLength": "1.5 in",
+                "tool_number": "1"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.99,
+                "HAND": true,
+                "LB": 1.5,
+                "LCF": 1.5,
+                "NOF": 1,
+                "OAL": 3.375,
+                "assemblyGaugeLength": 8.12496062992126,
+                "profile": [
+                    {
+                        "end": [
+                            0,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.158237205583712,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.2535,
+                            0.055
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.2535,
+                            0.57
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.30925,
+                            0.675
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.495,
+                            0.675
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.495,
+                            1.25
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.25,
+                            1.25
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.25,
+                            3.375
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            3.375
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "47b908fb-e0d4-42b8-b3f0-2308c80f3b83",
+            "holder": {
+                "description": "1/2\" End Mill Holder 2.625\" Gage Length (Cat 50)",
+                "gaugeLength": 168.274,
+                "guid": "1e509f08-1906-4f2d-9cee-32cb40c6712d",
+                "last_modified": 1573916869196,
+                "product-id": "22937-2.625",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "515a41e9-7440-40ac-a2c4-8a5b49ccd88a",
+                "segments": [
+                    {
+                        "height": 10.458,
+                        "lower-diameter": 19.45900000000001,
+                        "upper-diameter": 31.75000000000001
+                    },
+                    {
+                        "height": 18.216,
+                        "lower-diameter": 31.75000000000001,
+                        "upper-diameter": 31.75000000000001
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 31.75000000000001,
+                        "upper-diameter": 37.75
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "expressions": {
+                            "tool_coolant": "'flood'",
+                            "tool_feedCutting": "2 inpm",
+                            "tool_feedPlunge": "2 inpm",
+                            "tool_feedRamp": "2 inpm",
+                            "tool_spindleSpeed": "600 rpm"
+                        },
+                        "f_n": 0.003333333333333,
+                        "f_z": 0.003333333333333,
+                        "guid": "1fc5375e-4cd2-bb5d-b5cd-9d8360332ebc",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 600,
+                        "n_ramp": 600,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 155.50883635269474,
+                        "v_f": 2,
+                        "v_f_leadIn": 2,
+                        "v_f_leadOut": 2,
+                        "v_f_plunge": 2,
+                        "v_f_ramp": 2,
+                        "v_f_transition": 2
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "SAE #8 PORT TOOL   3/4-16",
+            "expressions": {
+                "tool_bodyLength": "3 in",
+                "tool_description": "'SAE #8 PORT TOOL   3/4-16'",
+                "tool_diameterOffset": "1",
+                "tool_fluteLength": ".805 in",
+                "tool_lengthOffset": "1",
+                "tool_number": "1"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 1.1859,
+                "HAND": true,
+                "LB": 3,
+                "LCF": 0.805,
+                "NOF": 1,
+                "OAL": 4.0004,
+                "assemblyGaugeLength": 9.9903072,
+                "profile": [
+                    {
+                        "end": [
+                            3.278220000000001e-18,
+                            0.000385328
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.0779997,
+                            0.000153055
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.0958232,
+                            9.99791e-05
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.129397,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.145827,
+                            0.00862165
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.164548,
+                            0.0186151
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.18556,
+                            0.0299802
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.208863,
+                            0.0427172
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.234456,
+                            0.0568259
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.262341,
+                            0.0723063
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.292516,
+                            0.0891586
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.324981,
+                            0.107383
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.326543,
+                            0.63163
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.341747,
+                            0.646473
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.357642,
+                            0.662014
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.374228,
+                            0.678252
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.391504,
+                            0.695187
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.391826,
+                            0.803187
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.585823,
+                            0.802609
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.586534,
+                            1.04125
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.590191,
+                            1.04124
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.592949,
+                            1.96738
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.397869,
+                            2.08078
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": false,
+                        "center": [
+                            0.426599,
+                            2.13021
+                        ],
+                        "end": [
+                            0.369433,
+                            2.13038
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.370586,
+                            2.51742
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": true,
+                        "center": [
+                            0.332406,
+                            2.55997
+                        ],
+                        "end": [
+                            0.388847,
+                            2.55089
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": true,
+                        "center": [
+                            -1.17195,
+                            2.80205
+                        ],
+                        "end": [
+                            0.390315,
+                            3.04391
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": true,
+                        "center": [
+                            0.333822,
+                            3.03517
+                        ],
+                        "end": [
+                            0.372253,
+                            3.07749
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.374887,
+                            3.96179
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.337499,
+                            3.9994
+                        ]
+                    },
+                    {
+                        "end": [
+                            1.09274e-18,
+                            4.0004
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "0f5d4bf0-c090-4074-a606-19ff4097f1ad",
+            "holder": {
+                "description": "3/4\" End Mill Holder 3\" Gage Length (Cat 50)",
+                "gaugeLength": 6.9903072,
+                "guid": "",
+                "product-id": "SYIC-22941-3  (02115B)",
+                "product-link": "",
+                "segments": [
+                    {
+                        "height": 0.525354,
+                        "lower-diameter": 1.15984,
+                        "upper-diameter": 1.75047
+                    },
+                    {
+                        "height": 1.087,
+                        "lower-diameter": 1.75047,
+                        "upper-diameter": 1.75047
+                    },
+                    {
+                        "height": 0.627953,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 0.0393701,
+                        "lower-diameter": 3.79724,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.135433,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.081811,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.59252
+                    },
+                    {
+                        "height": 0.117992,
+                        "lower-diameter": 3.59252,
+                        "upper-diameter": 3.59252
+                    },
+                    {
+                        "height": 0.081811,
+                        "lower-diameter": 3.59252,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.134252,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.0393701,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.79724
+                    },
+                    {
+                        "height": 0.119961,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 4,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 1.62567
+                    }
+                ],
+                "type": "holder",
+                "unit": "inches",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "expressions": {
+                            "tool_coolant": "'flood'",
+                            "tool_feedCutting": "2 inpm",
+                            "tool_feedPlunge": "2 inpm",
+                            "tool_feedRamp": "2 inpm",
+                            "tool_spindleSpeed": "200 rpm"
+                        },
+                        "f_n": 0.01,
+                        "f_z": 0.01,
+                        "guid": "aafed07a-4d41-39e7-e910-0dbc1c181c67",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 200,
+                        "n_ramp": 200,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 62.09357879820225,
+                        "v_f": 2,
+                        "v_f_leadIn": 2,
+                        "v_f_leadOut": 2,
+                        "v_f_plunge": 2,
+                        "v_f_ramp": 2,
+                        "v_f_transition": 2
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "SAE 24 PORT TOOL",
+            "expressions": {
+                "holder_description": "'1\" End Mill Holder 8\" Gage Length (Cat 50)'",
+                "tool_description": "'SAE 24 PORT TOOL'",
+                "tool_lengthOffset": "1",
+                "tool_number": "1"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 2.560740158653632,
+                "HAND": true,
+                "LB": 1.46922780192552,
+                "LCF": 1.46922780192552,
+                "NOF": 1,
+                "OAL": 1.46922780192552,
+                "assemblyGaugeLength": 9.4695033924767,
+                "profile": [
+                    {
+                        "end": [
+                            0,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.7003700793268174,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.7503700793268167,
+                            0.05000000000000376
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.7503700793268167,
+                            0.30000000000000016
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.8988700793268195,
+                            0.3892278019255953
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.898500000000001,
+                            1.2264552294292268
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.9378700793268184,
+                            1.2658253087560465
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.9672725724963658,
+                            1.295227801925598
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.9765404501953756,
+                            1.3298159923766146
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": false,
+                        "center": [
+                            0.9861997084582648,
+                            1.3272278019255908
+                        ],
+                        "end": [
+                            0.9861997084582648,
+                            1.3372278019255937
+                        ]
+                    },
+                    {
+                        "end": [
+                            1.2803700793268162,
+                            1.3372278019255937
+                        ]
+                    },
+                    {
+                        "end": [
+                            1.2803700793268162,
+                            1.46922780192552
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            1.46922780192552
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            0.5842278019255943
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "7e681226-ced7-41ca-820d-9be349b480c4",
+            "holder": {
+                "description": "1\" End Mill Holder 8\" Gage Length (Cat 50)",
+                "expressions": {
+                    "tool_description": "'1\" End Mill Holder 8\" Gage Length (Cat 50)'",
+                    "tool_holderGaugeLength": "203.207 mm",
+                    "tool_unit": "'inches'"
+                },
+                "gaugeLength": 8.00027559055118,
+                "guid": "66fd5a7f-e1e1-417e-93ab-6936c9d9cbcd",
+                "product-id": "22945",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "segments": [
+                    {
+                        "height": 0.2683070866141733,
+                        "lower-diameter": 1.6497637795275593,
+                        "upper-diameter": 2
+                    },
+                    {
+                        "height": 6,
+                        "lower-diameter": 2,
+                        "upper-diameter": 2
+                    },
+                    {
+                        "height": 0.11811023622047244,
+                        "lower-diameter": 2,
+                        "upper-diameter": 2.236220472440945
+                    },
+                    {
+                        "height": 0.6279527559055118,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 0.03937007874015748,
+                        "lower-diameter": 3.79724409448819,
+                        "upper-diameter": 3.8759842519685046
+                    },
+                    {
+                        "height": 0.13543307086614173,
+                        "lower-diameter": 3.8759842519685046,
+                        "upper-diameter": 3.8759842519685046
+                    },
+                    {
+                        "height": 0.08181102362204724,
+                        "lower-diameter": 3.8759842519685046,
+                        "upper-diameter": 3.59251968503937
+                    },
+                    {
+                        "height": 0.11799212598425196,
+                        "lower-diameter": 3.59251968503937,
+                        "upper-diameter": 3.59251968503937
+                    },
+                    {
+                        "height": 0.08181102362204724,
+                        "lower-diameter": 3.59251968503937,
+                        "upper-diameter": 3.8759842519685046
+                    },
+                    {
+                        "height": 0.134251968503937,
+                        "lower-diameter": 3.8759842519685046,
+                        "upper-diameter": 3.8759842519685046
+                    },
+                    {
+                        "height": 0.03937007874015748,
+                        "lower-diameter": 3.8759842519685046,
+                        "upper-diameter": 3.79724409448819
+                    },
+                    {
+                        "height": 0.11996062992125986,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 4,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 1.6256692913385828
+                    }
+                ],
+                "type": "holder",
+                "unit": "inches",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "expressions": {
+                            "tool_feedCutting": "2.00 inpm",
+                            "tool_feedPlunge": "2.00 inpm",
+                            "tool_feedRamp": "2.00 inpm",
+                            "tool_spindleSpeed": "50 rpm"
+                        },
+                        "f_n": 0.04,
+                        "f_z": 0.04,
+                        "guid": "81a74b62-4061-3355-7a5d-1d92a8fe4a7e",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 50,
+                        "n_ramp": 50,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 33.52001029241088,
+                        "v_f": 2,
+                        "v_f_leadIn": 2,
+                        "v_f_leadOut": 2,
+                        "v_f_plunge": 2,
+                        "v_f_ramp": 2,
+                        "v_f_transition": 2
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "SAE #10 PORT TOOL   7/8-14",
+            "expressions": {
+                "tool_bodyLength": "3 in",
+                "tool_description": "'SAE #10 PORT TOOL   7/8-14'",
+                "tool_diameter": "1.344 in",
+                "tool_diameterOffset": "1",
+                "tool_fluteLength": ".805 in",
+                "tool_lengthOffset": "1",
+                "tool_number": "1"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 1.344,
+                "HAND": true,
+                "LB": 3,
+                "LCF": 0.805,
+                "NOF": 1,
+                "OAL": 4.0004,
+                "assemblyGaugeLength": 9.9903072,
+                "profile": [
+                    {
+                        "end": [
+                            3.278220000000001e-18,
+                            0.000385328
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.0779997,
+                            0.000153055
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.0958232,
+                            9.99791e-05
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.129397,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.145827,
+                            0.00862165
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.164548,
+                            0.0186151
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.18556,
+                            0.0299802
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.208863,
+                            0.0427172
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.234456,
+                            0.0568259
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.262341,
+                            0.0723063
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.292516,
+                            0.0891586
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.324981,
+                            0.107383
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.326543,
+                            0.63163
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.341747,
+                            0.646473
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.357642,
+                            0.662014
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.374228,
+                            0.678252
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.391504,
+                            0.695187
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.391826,
+                            0.803187
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.585823,
+                            0.802609
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.586534,
+                            1.04125
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.590191,
+                            1.04124
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.592949,
+                            1.96738
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.397869,
+                            2.08078
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": false,
+                        "center": [
+                            0.426599,
+                            2.13021
+                        ],
+                        "end": [
+                            0.369433,
+                            2.13038
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.370586,
+                            2.51742
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": true,
+                        "center": [
+                            0.332406,
+                            2.55997
+                        ],
+                        "end": [
+                            0.388847,
+                            2.55089
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": true,
+                        "center": [
+                            -1.17195,
+                            2.80205
+                        ],
+                        "end": [
+                            0.390315,
+                            3.04391
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": true,
+                        "center": [
+                            0.333822,
+                            3.03517
+                        ],
+                        "end": [
+                            0.372253,
+                            3.07749
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.374887,
+                            3.96179
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.337499,
+                            3.9994
+                        ]
+                    },
+                    {
+                        "end": [
+                            1.09274e-18,
+                            4.0004
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "1ae89128-2ab9-413a-ad1f-f8a9b56e8f2d",
+            "holder": {
+                "description": "3/4\" End Mill Holder 3\" Gage Length (Cat 50)",
+                "gaugeLength": 6.9903072,
+                "guid": "",
+                "product-id": "SYIC-22941-3  (02115B)",
+                "product-link": "",
+                "segments": [
+                    {
+                        "height": 0.525354,
+                        "lower-diameter": 1.15984,
+                        "upper-diameter": 1.75047
+                    },
+                    {
+                        "height": 1.087,
+                        "lower-diameter": 1.75047,
+                        "upper-diameter": 1.75047
+                    },
+                    {
+                        "height": 0.627953,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 0.0393701,
+                        "lower-diameter": 3.79724,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.135433,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.081811,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.59252
+                    },
+                    {
+                        "height": 0.117992,
+                        "lower-diameter": 3.59252,
+                        "upper-diameter": 3.59252
+                    },
+                    {
+                        "height": 0.081811,
+                        "lower-diameter": 3.59252,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.134252,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.0393701,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.79724
+                    },
+                    {
+                        "height": 0.119961,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 4,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 1.62567
+                    }
+                ],
+                "type": "holder",
+                "unit": "inches",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "expressions": {
+                            "tool_coolant": "'flood'",
+                            "tool_feedCutting": "2 inpm",
+                            "tool_feedPlunge": "2 inpm",
+                            "tool_feedRamp": "2 inpm",
+                            "tool_spindleSpeed": "200 rpm"
+                        },
+                        "f_n": 0.01,
+                        "f_z": 0.01,
+                        "guid": "aafed07a-4d41-39e7-e910-0dbc1c181c67",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 200,
+                        "n_ramp": 200,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 70.37167544041137,
+                        "v_f": 2,
+                        "v_f_leadIn": 2,
+                        "v_f_leadOut": 2,
+                        "v_f_plunge": 2,
+                        "v_f_ramp": 2,
+                        "v_f_transition": 2
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "SAE #12 PORT TOOL    1 1/16-12 TAP",
+            "expressions": {
+                "tool_description": "'SAE #12 PORT TOOL    1 1/16-12 TAP'",
+                "tool_diameterOffset": "1",
+                "tool_lengthOffset": "1",
+                "tool_number": "1"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 1.635,
+                "HAND": true,
+                "LB": 3.75,
+                "LCF": 3.75,
+                "NOF": 1,
+                "OAL": 3.75,
+                "assemblyGaugeLength": 11.74972440944882,
+                "profile": [
+                    {
+                        "end": [
+                            0,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.449972232502675,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.487500000000001,
+                            0.0650000000000004
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.4875000000000008,
+                            0.335
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.4675000000000008,
+                            0.3549999999999998
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.4675000000000007,
+                            0.4312269885554933
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.5382730114445058,
+                            0.502
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.573760508712675,
+                            0.634441142838269
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": false,
+                        "center": [
+                            0.581004952409843,
+                            0.6325
+                        ],
+                        "end": [
+                            0.581004952409843,
+                            0.64
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.8175000000000007,
+                            0.64
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.8175000000000004,
+                            0.945
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.8000000000000006,
+                            0.945
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.8000000000000006,
+                            1.59
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": true,
+                        "center": [
+                            0.7700000000000007,
+                            1.59
+                        ],
+                        "end": [
+                            0.7700000000000007,
+                            1.62
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.4050000000000005,
+                            1.62
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": false,
+                        "center": [
+                            0.4050000000000005,
+                            1.65
+                        ],
+                        "end": [
+                            0.3750000000000008,
+                            1.65
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.375,
+                            3.7
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.32500000000000023,
+                            3.75
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            3.75
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "e9839cb6-0392-4efa-b438-24115f991525",
+            "holder": {
+                "description": "3/4\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 7.99972440944882,
+                "guid": "9afaabbc-fce8-4891-9a55-adfd5387401c",
+                "product-id": "22941",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "segments": [
+                    {
+                        "height": 0.5253543307086613,
+                        "lower-diameter": 1.15984251968504,
+                        "upper-diameter": 1.750472440944882
+                    },
+                    {
+                        "height": 1.433228346456693,
+                        "lower-diameter": 1.750472440944882,
+                        "upper-diameter": 1.750472440944882
+                    },
+                    {
+                        "height": 0.6631889763779527,
+                        "lower-diameter": 1.750472440944882,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 0.6279527559055118,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 0.03937007874015748,
+                        "lower-diameter": 3.797244094488189,
+                        "upper-diameter": 3.875984251968504
+                    },
+                    {
+                        "height": 0.13543307086614173,
+                        "lower-diameter": 3.875984251968504,
+                        "upper-diameter": 3.875984251968504
+                    },
+                    {
+                        "height": 0.08181102362204724,
+                        "lower-diameter": 3.875984251968504,
+                        "upper-diameter": 3.59251968503937
+                    },
+                    {
+                        "height": 0.11799212598425196,
+                        "lower-diameter": 3.59251968503937,
+                        "upper-diameter": 3.59251968503937
+                    },
+                    {
+                        "height": 0.08181102362204724,
+                        "lower-diameter": 3.59251968503937,
+                        "upper-diameter": 3.875984251968504
+                    },
+                    {
+                        "height": 0.134251968503937,
+                        "lower-diameter": 3.875984251968504,
+                        "upper-diameter": 3.875984251968504
+                    },
+                    {
+                        "height": 0.03937007874015748,
+                        "lower-diameter": 3.875984251968504,
+                        "upper-diameter": 3.797244094488189
+                    },
+                    {
+                        "height": 0.11996062992125985,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 4,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 1.6256692913385826
+                    }
+                ],
+                "type": "holder",
+                "unit": "inches",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "expressions": {
+                            "tool_feedCutting": "1.00 inpm",
+                            "tool_feedPlunge": "1.0 inpm",
+                            "tool_feedRamp": "1.00 inpm",
+                            "tool_spindleSpeed": "125 rpm"
+                        },
+                        "f_n": 0.008,
+                        "f_z": 0.008,
+                        "guid": "7378de72-4275-d13e-b9c7-68941087e36f",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 125,
+                        "n_ramp": 125,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 53.50524988145117,
+                        "v_f": 1,
+                        "v_f_leadIn": 1,
+                        "v_f_leadOut": 1,
+                        "v_f_plunge": 1,
+                        "v_f_ramp": 1,
+                        "v_f_transition": 1
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "carbide",
+            "GRADE": "Mill Generic",
+            "description": "SPECIAL SPRINGS TAPER MILL",
+            "expressions": {
+                "tool_bodyLength": "1.3 in",
+                "tool_description": "'SPECIAL SPRINGS TAPER MILL'",
+                "tool_fluteLength": ".8 in",
+                "tool_material": "'carbide'",
+                "tool_number": "1",
+                "tool_numberOfFlutes": "4",
+                "tool_tipOffset": "0 in"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.5000000000000108,
+                "HAND": true,
+                "LB": 1.3,
+                "LCF": 0.8,
+                "NOF": 4,
+                "OAL": 3,
+                "assemblyGaugeLength": 9.29688976377953,
+                "profile": [
+                    {
+                        "end": [
+                            0,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.11500000000000192,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.20300000000000049,
+                            0.0880000000000089
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.2500000000000054,
+                            0.26340638795581517
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.2500000000000054,
+                            3
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            3
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "18458d1b-dc0a-4756-bc04-2874a9d63122",
+            "holder": {
+                "description": "1/2\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "expressions": {
+                    "tool_holderGaugeLength": "segment_1_height + segment_2_height + segment_3_height + segment_4_height + segment_5_height + segment_6_height + segment_7_height + segment_8_height + segment_9_height + segment_10_height + segment_11_height + segment_12_height + segment_13_height"
+                },
+                "gaugeLength": 203.121,
+                "guid": "49cb7fe9-813d-4859-8423-9a6619d2dcb6",
+                "last_modified": 1591611632175,
+                "product-id": "22937",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "08659724-2e16-4b78-a4f9-eb0946307995",
+                "segments": [
+                    {
+                        "height": 10.458,
+                        "lower-diameter": 19.459,
+                        "upper-diameter": 31.75
+                    },
+                    {
+                        "height": 42.49,
+                        "lower-diameter": 31.75,
+                        "upper-diameter": 31.75
+                    },
+                    {
+                        "height": 13.573,
+                        "lower-diameter": 31.75,
+                        "upper-diameter": 52.463
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1768147298890,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "expressions": {
+                            "tool_coolant": "'flood'",
+                            "tool_feedPerTooth": ".002 in",
+                            "tool_feedPlunge": "50 inpm",
+                            "tool_feedRamp": "15.2 inpm",
+                            "tool_spindleSpeed": "1900 rpm"
+                        },
+                        "f_n": 0.02631578947368421,
+                        "f_z": 0.002,
+                        "guid": "15bfa139-8a41-b51f-9f84-ef8893c0e708",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 1900,
+                        "n_ramp": 1900,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 248.70941840919733,
+                        "v_f": 15.200000000000005,
+                        "v_f_leadIn": 15.200000000000005,
+                        "v_f_leadOut": 15.200000000000005,
+                        "v_f_plunge": 50,
+                        "v_f_ramp": 15.2,
+                        "v_f_transition": 15.200000000000005
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "PORT TOOL FOR G1/8 BSPP ",
+            "expressions": {
+                "tool_description": "'PORT TOOL FOR G1/8 BSPP '",
+                "tool_diameter": ".656 in"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.656,
+                "HAND": true,
+                "LB": 1.15,
+                "LCF": 0.468,
+                "NOF": 1,
+                "OAL": 1.15,
+                "assemblyGaugeLength": 9.14688976377953,
+                "profile": [
+                    {
+                        "end": [
+                            0,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.136,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.136,
+                            0.4
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.161992550094512,
+                            0.468
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.345,
+                            0.468
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.345,
+                            1.15
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            1.15
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "aab7ddad-0021-490b-b479-0cd1376549da",
+            "holder": {
+                "description": "1/2\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "gaugeLength": 203.121,
+                "guid": "49cb7fe9-813d-4859-8423-9a6619d2dcb6",
+                "last_modified": 1591611632175,
+                "product-id": "22937",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "08659724-2e16-4b78-a4f9-eb0946307995",
+                "segments": [
+                    {
+                        "height": 10.458,
+                        "lower-diameter": 19.45900000000001,
+                        "upper-diameter": 31.75000000000001
+                    },
+                    {
+                        "height": 42.49,
+                        "lower-diameter": 31.75000000000001,
+                        "upper-diameter": 31.75000000000001
+                    },
+                    {
+                        "height": 13.573,
+                        "lower-diameter": 31.75000000000001,
+                        "upper-diameter": 52.463
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.008,
+                        "f_z": 0.008,
+                        "guid": "cee2e9eb-471f-fb64-e0ce-39bbf87d4201",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 250,
+                        "n_ramp": 250,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 42.935099599060514,
+                        "v_f": 2,
+                        "v_f_leadIn": 2,
+                        "v_f_leadOut": 2,
+                        "v_f_plunge": 2,
+                        "v_f_ramp": 2,
+                        "v_f_transition": 2
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "unspecified",
+            "GRADE": "Mill Generic",
+            "description": "SAEJ1926-05R - SAE#5 O-RING BOSS REAMER PILOT CARBIDE TIPPED PORT TOOL 1/2-20 THREAD (5/16 TUBE) 3.12 OAL",
+            "expressions": {
+                "tool_bodyLength": "1.625 in",
+                "tool_description": "'SAEJ1926-05R - SAE#5 O-RING BOSS REAMER PILOT CARBIDE TIPPED PORT TOOL 1/2-20 THREAD (5/16 TUBE) 3.12 OAL'",
+                "tool_fluteLength": ".604 in",
+                "tool_number": "1",
+                "tool_productLink": "'https://sct-usa.com/port-tool-saej1926-r'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.916,
+                "HAND": true,
+                "LB": 1.625,
+                "LCF": 0.604,
+                "NOF": 1,
+                "OAL": 3.12,
+                "assemblyGaugeLength": 9.62188976377953,
+                "profile": [
+                    {
+                        "end": [
+                            1.2423006381433254e-31,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.1470577137,
+                            0
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.225,
+                            0.045000000000000026
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.225,
+                            0.4722182127000002
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.2547817873,
+                            0.502
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.27625,
+                            0.603
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.458,
+                            0.603
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.458,
+                            0.8480000000000003
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.4375,
+                            0.8480000000000003
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.4375,
+                            1.215
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": true,
+                        "center": [
+                            0.4075,
+                            1.215
+                        ],
+                        "end": [
+                            0.4075,
+                            1.245
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.27985,
+                            1.2449999999999997
+                        ]
+                    },
+                    {
+                        "arc": true,
+                        "ccw": false,
+                        "center": [
+                            0.27985,
+                            1.275
+                        ],
+                        "end": [
+                            0.24985,
+                            1.275
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.24985,
+                            3.07
+                        ]
+                    },
+                    {
+                        "end": [
+                            0.19985,
+                            3.12
+                        ]
+                    },
+                    {
+                        "end": [
+                            0,
+                            3.12
+                        ]
+                    }
+                ],
+                "tip-offset": 0
+            },
+            "guid": "82032ca9-9711-40f2-8d71-57766801c0fa",
+            "holder": {
+                "description": "1/2\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "expressions": {
+                    "tool_holderGaugeLength": "segment_1_height + segment_2_height + segment_3_height + segment_4_height + segment_5_height + segment_6_height + segment_7_height + segment_8_height + segment_9_height + segment_10_height + segment_11_height + segment_12_height + segment_13_height"
+                },
+                "gaugeLength": 203.121,
+                "guid": "49cb7fe9-813d-4859-8423-9a6619d2dcb6",
+                "last_modified": 1591611632175,
+                "product-id": "22937",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "08659724-2e16-4b78-a4f9-eb0946307995",
+                "segments": [
+                    {
+                        "height": 10.458,
+                        "lower-diameter": 19.459,
+                        "upper-diameter": 31.75
+                    },
+                    {
+                        "height": 42.49,
+                        "lower-diameter": 31.75,
+                        "upper-diameter": 31.75
+                    },
+                    {
+                        "height": 13.573,
+                        "lower-diameter": 31.75,
+                        "upper-diameter": 52.463
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1769609491962,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://sct-usa.com/port-tool-saej1926-r",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "expressions": {
+                            "tool_feedPerRevolution": ".0045 in",
+                            "tool_feedPerTooth": ".0045 in",
+                            "tool_feedRamp": "2.538 inpm",
+                            "tool_spindleSpeed": "564 rpm"
+                        },
+                        "f_n": 0.0045,
+                        "f_z": 0.0045,
+                        "guid": "ceed593b-ec43-e7c5-cf85-a3a8bf71c3b3",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 564,
+                        "n_ramp": 564,
+                        "name": "Default Preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 135.25184692234777,
+                        "v_f": 2.538,
+                        "v_f_leadIn": 2.538,
+                        "v_f_leadOut": 2.538,
+                        "v_f_plunge": 2.538,
+                        "v_f_ramp": 2.538,
+                        "v_f_transition": 2.538
+                    }
+                ]
+            },
+            "type": "form mill",
+            "unit": "inches",
+            "vendor": ""
+        }
+    ],
+    "version": 36
+}

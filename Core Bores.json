@@ -1,0 +1,2391 @@
+{
+    "data": [
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.969 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.9689999999999996,
+                "HAND": true,
+                "LB": 8.07,
+                "LCF": 5.91,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 10.83,
+                "RE": 0,
+                "SFDM": 1.4999999999999998,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 5.91,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "27b9d85c-71cc-44fc-b0fa-d0352d7ec68c",
+            "holder": {
+                "description": "1.50\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "5d46f911-b58b-4a0e-acdc-a30794edeb62",
+                "last_modified": 1574022518523,
+                "product-id": "22949",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "ac469232-6a39-4a9b-95a8-6589bca4378f",
+                "segments": [
+                    {
+                        "height": 7.756,
+                        "lower-diameter": 46.052,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 72.121,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 14.784,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575549090327,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0500150N7R01",
+            "product-link": "https://www.ingersoll-imc.com/product/3240499?quick-search=Q0500150N7R01",
+            "reference_guid": "bc4abc38-265d-445f-ad1b-6257e67147c0",
+            "shaft": {
+                "guid": "5fd74f41-2938-474d-8853-88415c1bd90d",
+                "segments": [
+                    {
+                        "height": 1.08,
+                        "lower-diameter": 1.969,
+                        "upper-diameter": 2.36
+                    },
+                    {
+                        "height": 1.08,
+                        "lower-diameter": 2.36,
+                        "upper-diameter": 2.36
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.004964539007092198,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 1551,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.5141245881905,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 7.699999999999999,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø.781 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 0.7809999999999998,
+                "HAND": true,
+                "LB": 5.159999999999998,
+                "LCF": 3.9099999999999997,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 7.359999999999999,
+                "RE": 0,
+                "SFDM": 0.9999999999999999,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 3.9099999999999997,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "35187954-8563-4167-b55e-af64076dee2f",
+            "holder": {
+                "description": "1\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "guid": "a736aa68-7b58-4828-b27c-c66de1550f5b",
+                "last_modified": 1573928015022,
+                "product-id": "22945",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "30324919-7d9c-4781-87e6-12859d52f00e",
+                "segments": [
+                    {
+                        "height": 6.815,
+                        "lower-diameter": 41.904,
+                        "upper-diameter": 50.8
+                    },
+                    {
+                        "height": 56.792,
+                        "lower-diameter": 50.8,
+                        "upper-diameter": 50.8
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 50.8,
+                        "upper-diameter": 56.8
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575549478849,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0198099N5R01",
+            "product-link": "https://www.ingersoll-imc.com/product/3211915?quick-search=Q0198099N5R01",
+            "shaft": {
+                "guid": "dd179ea5-2f6a-4bf5-9eb5-0fcf74980563",
+                "segments": [
+                    {
+                        "height": 0.625,
+                        "lower-diameter": 0.781,
+                        "upper-diameter": 1.26
+                    },
+                    {
+                        "height": 0.625,
+                        "lower-diameter": 1.26,
+                        "upper-diameter": 1.26
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.0049846625766871155,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 3912,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.8683391598826,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 19.499999999999996,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.437 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.4369999999999996,
+                "HAND": true,
+                "LB": 7.639999999999999,
+                "LCF": 5.749999999999999,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 10,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 5.749999999999999,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "459362e4-02ee-4852-9300-25af83ef8327",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575549324934,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0365146N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product?ecatProductId=37205",
+            "shaft": {
+                "guid": "8cb8b3e1-7c3e-4d42-b53e-9423bd567f25",
+                "segments": [
+                    {
+                        "height": 0.945,
+                        "lower-diameter": 1.437,
+                        "upper-diameter": 2.17
+                    },
+                    {
+                        "height": 0.945,
+                        "lower-diameter": 2.17,
+                        "upper-diameter": 2.17
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.0049858889934148625,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 2126,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.8133612884448,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 10.599999999999998,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.719 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.7189999999999996,
+                "HAND": true,
+                "LB": 7.17,
+                "LCF": 5.159999999999998,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 9.53,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 5.159999999999998,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "4a7f88b6-6f8f-4ea2-af8c-6840250abad5",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575548869671,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0437131N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product/6180767?quick-search=Q0437131N6R01",
+            "reference_guid": "bc4abc38-265d-445f-ad1b-6257e67147c0",
+            "shaft": {
+                "guid": "f8f85027-912d-4018-b851-0f29feb01705",
+                "segments": [
+                    {
+                        "height": 1.005,
+                        "lower-diameter": 1.719,
+                        "upper-diameter": 2.36
+                    },
+                    {
+                        "height": 1.005,
+                        "lower-diameter": 2.36,
+                        "upper-diameter": 2.36
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.004952166572875633,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 1777,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.708903332713,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 8.8,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.031 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.03125,
+                "HAND": true,
+                "LB": 5.55,
+                "LCF": 4.119999999999998,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 7.909999999999999,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 4.119999999999998,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "4cd240f0-9a58-49be-8a8e-bed4cee4a36f",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575547048110,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0262105N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product/3240706?quick-search=Q0262105N6R01",
+            "shaft": {
+                "guid": "e6bdf1e0-8aef-4e61-a325-f01bd5c3476e",
+                "segments": [
+                    {
+                        "height": 0.715,
+                        "lower-diameter": 1.031,
+                        "upper-diameter": 1.77
+                    },
+                    {
+                        "height": 0.715,
+                        "lower-diameter": 1.77,
+                        "upper-diameter": 1.77
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.004994937563280459,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 2963,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.9525731129073,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 14.8,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.250 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.25,
+                "HAND": true,
+                "LB": 7.94,
+                "LCF": 6.250000000000004,
+                "NOF": 2,
+                "OAL": 10.31,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "shoulder-length": 6.250000000000004
+            },
+            "guid": "516f47d6-2f7e-4007-b00b-d9c391448451",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.34800000000001,
+                        "upper-diameter": 63.506000000000014
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506000000000014,
+                        "upper-diameter": 63.506000000000014
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506000000000014,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 15.950000000000001,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0318159N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product/6180992?quick-search=Q0318159N6R01",
+            "shaft": {
+                "segments": [
+                    {
+                        "height": 0.845,
+                        "lower-diameter": 1.252,
+                        "upper-diameter": 2.17
+                    },
+                    {
+                        "height": 0.845,
+                        "lower-diameter": 2.17,
+                        "upper-diameter": 2.17
+                    }
+                ],
+                "type": "shaft"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.005,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 2440,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "v_c": 798.4881327874057,
+                        "v_f_plunge": 12.200000000000001,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.219 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.2189999999999999,
+                "HAND": true,
+                "LB": 6.539999999999999,
+                "LCF": 4.879999999999999,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 8.82,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 4.879999999999999,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "6e3259b9-e353-4398-bb6c-8f442bb99dfd",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575548222306,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0310124N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product?ecatProductId=37197",
+            "shaft": {
+                "guid": "66084768-f3b6-48db-87d0-d6954fb175dd",
+                "segments": [
+                    {
+                        "height": 0.83,
+                        "lower-diameter": 1.219,
+                        "upper-diameter": 2.17
+                    },
+                    {
+                        "height": 0.83,
+                        "lower-diameter": 2.17,
+                        "upper-diameter": 2.17
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.004988028731045491,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 2506,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.7484350402709,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 12.5,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø.812 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 0.8125,
+                "HAND": true,
+                "LB": 5.35,
+                "LCF": 4.07,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 7.559999999999999,
+                "RE": 0,
+                "SFDM": 0.9999999999999999,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 4.07,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "9adc8785-aa9d-4b81-ae81-a923ada7abc8",
+            "holder": {
+                "description": "1\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "guid": "a736aa68-7b58-4828-b27c-c66de1550f5b",
+                "last_modified": 1573928015022,
+                "product-id": "22945",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "30324919-7d9c-4781-87e6-12859d52f00e",
+                "segments": [
+                    {
+                        "height": 6.815,
+                        "lower-diameter": 41.904,
+                        "upper-diameter": 50.8
+                    },
+                    {
+                        "height": 56.792,
+                        "lower-diameter": 50.8,
+                        "upper-diameter": 50.8
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 50.8,
+                        "upper-diameter": 56.8
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575549376519,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0206103N5R01",
+            "product-link": "https://www.ingersoll-imc.com/product/3211916",
+            "reference_guid": "35187954-8563-4167-b55e-af64076dee2f",
+            "shaft": {
+                "guid": "a3b51992-913f-40fb-a388-b60c0e23336b",
+                "segments": [
+                    {
+                        "height": 0.64,
+                        "lower-diameter": 0.812,
+                        "upper-diameter": 1.26
+                    },
+                    {
+                        "height": 0.64,
+                        "lower-diameter": 1.26,
+                        "upper-diameter": 1.26
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.005,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 3760,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.7971297264015,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 18.8,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.468 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.468,
+                "HAND": true,
+                "LB": 7.639999999999999,
+                "LCF": 5.869999999999999,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 10,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 5.869999999999999,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "af5aa8ad-d283-4f3f-badb-04bb6c7faafc",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575549229280,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0373149N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product/3211621?quick-search=Q0373149N6R01",
+            "reference_guid": "459362e4-02ee-4852-9300-25af83ef8327",
+            "shaft": {
+                "guid": "3637b527-8837-48b3-891b-25b655367ea8",
+                "segments": [
+                    {
+                        "height": 0.885,
+                        "lower-diameter": 1.468,
+                        "upper-diameter": 2.17
+                    },
+                    {
+                        "height": 0.885,
+                        "lower-diameter": 2.17,
+                        "upper-diameter": 2.17
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.005,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 2080,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.3887226814348,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 10.4,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.000 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 0.9999999999999999,
+                "HAND": true,
+                "LB": 6.569999999999999,
+                "LCF": 5,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 8.939999999999998,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 5,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "b858ea06-9ca9-4476-b4a3-542080486845",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575547645864,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0254127N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product/3211923",
+            "reference_guid": "d563b59a-1831-4de8-b5aa-f38da32720b0",
+            "shaft": {
+                "guid": "283d8005-cae7-4331-9a88-c61029951707",
+                "segments": [
+                    {
+                        "height": 0.785,
+                        "lower-diameter": 1,
+                        "upper-diameter": 1.77
+                    },
+                    {
+                        "height": 0.785,
+                        "lower-diameter": 1.77,
+                        "upper-diameter": 1.77
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.0049754500818330605,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 3055,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.7971297264013,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 15.2,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.937 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.9369999999999998,
+                "HAND": true,
+                "LB": 7.909999999999999,
+                "LCF": 5.81,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 10.669999999999998,
+                "RE": 0,
+                "SFDM": 1.4999999999999998,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 5.81,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "bc4abc38-265d-445f-ad1b-6257e67147c0",
+            "holder": {
+                "description": "1.50\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "5d46f911-b58b-4a0e-acdc-a30794edeb62",
+                "last_modified": 1574022518523,
+                "product-id": "22949",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "ac469232-6a39-4a9b-95a8-6589bca4378f",
+                "segments": [
+                    {
+                        "height": 7.756,
+                        "lower-diameter": 46.052,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 72.121,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 14.784,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575549195148,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0492148N7R01",
+            "product-link": "https://www.ingersoll-imc.com/product/3240498?quick-search=Q0492148N7R01",
+            "shaft": {
+                "guid": "d499db9c-c897-4e55-a4f7-ffa38c8eead7",
+                "segments": [
+                    {
+                        "height": 1.05,
+                        "lower-diameter": 1.937,
+                        "upper-diameter": 2.36
+                    },
+                    {
+                        "height": 1.05,
+                        "lower-diameter": 2.36,
+                        "upper-diameter": 2.36
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.004946100190234622,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 1577,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.705238141284,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 7.799999999999999,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø2.000 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 2,
+                "HAND": true,
+                "LB": 8.2283,
+                "LCF": 6.1611,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 10.9842,
+                "RE": 0,
+                "SFDM": 1.5,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 6.1611,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "cf612051-3bb4-4476-b096-c845a43ed652",
+            "holder": {
+                "description": "1.50\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "5d46f911-b58b-4a0e-acdc-a30794edeb62",
+                "last_modified": 1574022518523,
+                "product-id": "22949",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "ac469232-6a39-4a9b-95a8-6589bca4378f",
+                "segments": [
+                    {
+                        "height": 7.756,
+                        "lower-diameter": 46.052,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 72.121,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 14.784,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1574481655898,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 41,
+                "length-offset": 41,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 41,
+                "turret": 0
+            },
+            "product-id": "Q0508152N7R01",
+            "product-link": "https://www.ingersoll-imc.com/product/3240500?quick-search=Q0508152N7R01",
+            "reference_guid": "8c90dbe0-b875-417a-b22f-e30155b399fc",
+            "shaft": {
+                "guid": "5e93ab91-caca-4a7b-b995-3c4ddd3ba629",
+                "segments": [
+                    {
+                        "height": 1.3305,
+                        "lower-diameter": 2,
+                        "upper-diameter": 2.3622
+                    },
+                    {
+                        "height": 0.7365,
+                        "lower-diameter": 2.3622,
+                        "upper-diameter": 2.3622
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.00357142857142857,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 1400,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 733.038285837618,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 5,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø.875 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 0.875,
+                "HAND": true,
+                "LB": 4.689999999999999,
+                "LCF": 3.4999999999999996,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 6.889999999999999,
+                "RE": 0,
+                "SFDM": 0.9999999999999999,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 3.4999999999999996,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "d46a6e47-863c-42fe-8326-38c8b1314a73",
+            "holder": {
+                "description": "1\" End Mill Holder 4\" Gage Length (Cat 50)",
+                "guid": "a736aa68-7b58-4828-b27c-c66de1550f5b",
+                "last_modified": 1573928015022,
+                "product-id": "22945",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "30324919-7d9c-4781-87e6-12859d52f00e",
+                "segments": [
+                    {
+                        "height": 6.815,
+                        "lower-diameter": 41.904,
+                        "upper-diameter": 50.8
+                    },
+                    {
+                        "height": 56.792,
+                        "lower-diameter": 50.8,
+                        "upper-diameter": 50.8
+                    },
+                    {
+                        "height": 3,
+                        "lower-diameter": 50.8,
+                        "upper-diameter": 56.8
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575546464490,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0222089N5R02",
+            "product-link": "https://www.ingersoll-imc.com/product/6180827?quick-search=Q0222089N5R02",
+            "shaft": {
+                "guid": "533d70c4-ab8a-449a-ad25-f62f5352417d",
+                "segments": [
+                    {
+                        "height": 0.595,
+                        "lower-diameter": 0.875,
+                        "upper-diameter": 1.26
+                    },
+                    {
+                        "height": 0.595,
+                        "lower-diameter": 1.26,
+                        "upper-diameter": 1.26
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.004999999999999999,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 3492,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.928029420301,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 17.459999999999997,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.063 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.0629999999999997,
+                "HAND": true,
+                "LB": 5.71,
+                "LCF": 4.249999999999999,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 8.269999999999998,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 4.249999999999999,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "d563b59a-1831-4de8-b5aa-f38da32720b0",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575547980522,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0270108N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product?ecatProductId=37192",
+            "shaft": {
+                "guid": "dfe6aef6-4071-4d45-87f2-ad425c42e60a",
+                "segments": [
+                    {
+                        "height": 0.73,
+                        "lower-diameter": 1.063,
+                        "upper-diameter": 1.77
+                    },
+                    {
+                        "height": 0.73,
+                        "lower-diameter": 1.77,
+                        "upper-diameter": 1.77
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.004975643702157272,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 2874,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.8133612884448,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 14.299999999999999,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "generic",
+            "description": "Ø1.312 Core Bore",
+            "geometry": {
+                "CSP": true,
+                "DC": 1.3125,
+                "HAND": true,
+                "LB": 6.889999999999999,
+                "LCF": 5.25,
+                "NOF": 2,
+                "NT": 0,
+                "OAL": 9.25,
+                "RE": 0,
+                "SFDM": 1.25,
+                "SIG": 180,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 5.25,
+                "thread-profile-angle": 0,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "e256633f-9a5f-4c1b-b11b-d2e0d8ce7e76",
+            "holder": {
+                "description": "1.25\" End Mill Holder 4.6\" Gage Length (Cat 50)",
+                "guid": "8bc9fa95-3dbe-48e5-a470-ad2e87a65bf5",
+                "last_modified": 1573927629701,
+                "product-id": "22947",
+                "product-link": "https://www.techniksusa.com/product/cat-50-precision-end-mill-holders/",
+                "reference_guid": "24a1189e-0588-412b-ad2d-cdeedaff7037",
+                "segments": [
+                    {
+                        "height": 4.758,
+                        "lower-diameter": 52.348,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 73.936,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 63.506
+                    },
+                    {
+                        "height": 3.172,
+                        "lower-diameter": 63.506,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 15.95,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.6,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1575548643642,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "Q0333133N6R01",
+            "product-link": "https://www.ingersoll-imc.com/product?ecatProductId=37201",
+            "shaft": {
+                "guid": "ce08f917-5482-4d3e-9169-4ddb957af23a",
+                "segments": [
+                    {
+                        "height": 0.82,
+                        "lower-diameter": 1.252,
+                        "upper-diameter": 2.17
+                    },
+                    {
+                        "height": 0.82,
+                        "lower-diameter": 2.17,
+                        "upper-diameter": 2.17
+                    }
+                ],
+                "type": "shaft",
+                "unit": "inches"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": null,
+                        "f_n": 0.004982817869415807,
+                        "f_z": 0,
+                        "guid": "7735bfcc-cdcf-4006-aa33-efcb6a9aea8f",
+                        "n": 2328,
+                        "n_ramp": 0,
+                        "name": "Default Preset",
+                        "tool-coolant": "tool",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 799.928029420301,
+                        "v_f": 0,
+                        "v_f_leadIn": 0,
+                        "v_f_leadOut": 0,
+                        "v_f_plunge": 11.6,
+                        "v_f_ramp": 0,
+                        "v_f_retract": 50
+                    }
+                ]
+            },
+            "type": "drill",
+            "unit": "inches",
+            "vendor": "Ingersoll"
+        }
+    ]
+}

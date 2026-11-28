@@ -1,0 +1,727 @@
+{
+    "data": [
+        {
+            "BMC": "hss",
+            "GRADE": "Mill Generic",
+            "description": "6\" SUPERFLY FACE MILL ",
+            "geometry": {
+                "CSP": false,
+                "DC": 5.92,
+                "HAND": true,
+                "LB": 2.5,
+                "LCF": 0.01,
+                "NOF": 1,
+                "NT": 0,
+                "OAL": 2.5,
+                "RE": 0,
+                "SFDM": 3.8,
+                "SIG": 0,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 1.4999999999999998,
+                "thread-profile-angle": 0,
+                "tip-diameter": 5.92,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "2e864646-d219-495b-8ed8-e3a3599d1f77",
+            "holder": {
+                "description": "FM Holder 1 1/2\" Arbor 2.4\" Gage Length (CAT 50)",
+                "guid": "590b5f2c-c96d-42a2-a486-ecaa332c0451",
+                "last_modified": 1573947570290,
+                "product-id": "22727",
+                "product-link": "https://www.techniksusa.com/wp-content/uploads/2019/01/TKS_cat_facemillarbors.pdf#page=4&zoom=80",
+                "reference_guid": "54be893b-2299-4aba-a25a-542dc020c86b",
+                "segments": [
+                    {
+                        "height": 41.91,
+                        "lower-diameter": 96.52,
+                        "upper-diameter": 96.52
+                    },
+                    {
+                        "height": 0.9999999999999998,
+                        "lower-diameter": 96.44999999999996,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.996999999999999,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.4099999999999997,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 0.9999999999999998,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.44999999999996
+                    },
+                    {
+                        "height": 3.0469999999999997,
+                        "lower-diameter": 69.84999999999998,
+                        "upper-diameter": 69.84999999999998
+                    },
+                    {
+                        "height": 101.59999999999997,
+                        "lower-diameter": 69.84999999999998,
+                        "upper-diameter": 41.29199999999999
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1585674193790,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "9c1584f3-ba07-4e3a-bca6-38ac327e3e0c",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.4,
+                        "f_z": 0.1,
+                        "guid": "270f1987-456a-a4f8-60d5-3eb2fca9dbc1",
+                        "n": 500,
+                        "n_ramp": 500,
+                        "name": "Default Preset",
+                        "tool-coolant": "air",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 774.9261878854822,
+                        "v_f": 50,
+                        "v_f_leadIn": 50,
+                        "v_f_leadOut": 50,
+                        "v_f_plunge": 200,
+                        "v_f_ramp": 50,
+                        "v_f_retract": 0
+                    }
+                ]
+            },
+            "type": "face mill",
+            "unit": "inches",
+            "vendor": ""
+        },
+        {
+            "BMC": "ti coated",
+            "GRADE": "Mill Generic",
+            "description": "ZCC 50MM Face Mill Rougher",
+            "geometry": {
+                "CSP": false,
+                "DC": 1.968503937007874,
+                "HAND": true,
+                "LB": 1.75,
+                "LCF": 0.236,
+                "NOF": 4,
+                "OAL": 1.75,
+                "RE": 0,
+                "SFDM": 1.75,
+                "TA": 45,
+                "shoulder-length": 0.236
+            },
+            "guid": "618d1e46-34b8-4df0-b4da-68591452093d",
+            "holder": {
+                "description": "FM Holder 3/4\" Arbor 3.5\" Gage Length (CAT 50)",
+                "guid": "6e2c61a1-18fd-4a8f-b831-4c72ab7efed1",
+                "last_modified": 1573947137384,
+                "product-id": "22721-3.5",
+                "product-link": "https://www.techniksusa.com/wp-content/uploads/2019/01/TKS_cat_facemillarbors.pdf#page=4&zoom=80",
+                "reference_guid": "999c0d9d-ec80-4916-b589-b04c7fa99c18",
+                "segments": [
+                    {
+                        "height": 69.85000000000001,
+                        "lower-diameter": 42.926,
+                        "upper-diameter": 42.926
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.997,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.45
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 69.85000000000001
+                    },
+                    {
+                        "height": 101.60000000000002,
+                        "lower-diameter": 69.85000000000001,
+                        "upper-diameter": 41.292
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "shaft": {
+                "segments": [
+                    {
+                        "height": 0.5,
+                        "lower-diameter": 2.375,
+                        "upper-diameter": 2.375
+                    },
+                    {
+                        "height": 0.5,
+                        "lower-diameter": 2.375,
+                        "upper-diameter": 1.75
+                    },
+                    {
+                        "height": 0.5,
+                        "lower-diameter": 1.75,
+                        "upper-diameter": 1.75
+                    }
+                ],
+                "type": "shaft"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.171821305841924,
+                        "f_z": 0.014819587628866,
+                        "guid": "6ec2a4c4-417d-cc6b-c63a-128517cf8df2",
+                        "n": 1164,
+                        "n_ramp": 1164,
+                        "name": "Steel",
+                        "stepdown": 0.06,
+                        "tool-coolant": "air",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 599.8710381854526,
+                        "v_f": 69,
+                        "v_f_leadIn": 69,
+                        "v_f_leadOut": 200,
+                        "v_f_plunge": 200,
+                        "v_f_ramp": 69
+                    },
+                    {
+                        "description": "",
+                        "f_n": 0.185185185185185,
+                        "f_z": 0.012169312169312,
+                        "guid": "996a3d65-5d8a-4be8-bbbc-bc64551df2d9",
+                        "n": 540,
+                        "n_ramp": 540,
+                        "name": "4140",
+                        "stepdown": 0.06,
+                        "tool-coolant": "air",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 556.5802624732355,
+                        "v_f": 46,
+                        "v_f_leadIn": 46,
+                        "v_f_leadOut": 200,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 61
+                    }
+                ]
+            },
+            "type": "face mill",
+            "unit": "inches",
+            "vendor": "ZCC"
+        },
+        {
+            "BMC": "hss",
+            "GRADE": "Mill Generic",
+            "description": "6\"   ZCC Face Mill",
+            "geometry": {
+                "CSP": false,
+                "DC": 5.999999999999999,
+                "HAND": true,
+                "LB": 2.5,
+                "LCF": 0.236,
+                "NOF": 1,
+                "OAL": 2.5,
+                "RE": 0,
+                "SFDM": 5.9,
+                "TA": 45,
+                "shoulder-length": 0.236
+            },
+            "guid": "9c1584f3-ba07-4e3a-bca6-38ac327e3e0c",
+            "holder": {
+                "description": "FM Holder 1 1/2\" Arbor 2.4\" Gage Length (CAT 50)",
+                "guid": "590b5f2c-c96d-42a2-a486-ecaa332c0451",
+                "last_modified": 1573947570290,
+                "product-id": "22727",
+                "product-link": "https://www.techniksusa.com/wp-content/uploads/2019/01/TKS_cat_facemillarbors.pdf#page=4&zoom=80",
+                "reference_guid": "54be893b-2299-4aba-a25a-542dc020c86b",
+                "segments": [
+                    {
+                        "height": 41.91,
+                        "lower-diameter": 96.52,
+                        "upper-diameter": 96.52
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 96.44999999999996,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.44,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.996999999999999,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 91.25
+                    },
+                    {
+                        "height": 2.078,
+                        "lower-diameter": 91.25,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 3.41,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 98.45
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 98.45,
+                        "upper-diameter": 96.44999999999996
+                    },
+                    {
+                        "height": 3.047,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 69.85
+                    },
+                    {
+                        "height": 101.59999999999998,
+                        "lower-diameter": 69.85,
+                        "upper-diameter": 41.291999999999994
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "shaft": {
+                "segments": [
+                    {
+                        "height": 0.5,
+                        "lower-diameter": 6.4,
+                        "upper-diameter": 6.4
+                    },
+                    {
+                        "height": 1,
+                        "lower-diameter": 6.4,
+                        "upper-diameter": 3.8
+                    },
+                    {
+                        "height": 0.5,
+                        "lower-diameter": 3.8,
+                        "upper-diameter": 3.8
+                    }
+                ],
+                "type": "shaft"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.444444444444444,
+                        "f_z": 0.133333333333333,
+                        "guid": "270f1987-456a-a4f8-60d5-3eb2fca9dbc1",
+                        "n": 450,
+                        "n_ramp": 500.0000000000001,
+                        "name": "Default Preset",
+                        "stepdown": 0.075,
+                        "tool-coolant": "air",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 706.8583470577032,
+                        "v_f": 60,
+                        "v_f_leadIn": 60.000000000000014,
+                        "v_f_leadOut": 60.000000000000014,
+                        "v_f_plunge": 200,
+                        "v_f_ramp": 50
+                    }
+                ]
+            },
+            "type": "face mill",
+            "unit": "inches",
+            "vendor": "ZCC"
+        },
+        {
+            "BMC": "hss",
+            "GRADE": "Mill Generic",
+            "description": "ZCC 100 MM Face Mill Rougher",
+            "expressions": {
+                "tool_description": "'ZCC 100 MM Face Mill Rougher'",
+                "tool_productId": "''",
+                "tool_productLink": "''",
+                "tool_vendor": "'ZCC'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3.937,
+                "HAND": true,
+                "LB": 2.4802,
+                "LCF": 0.236,
+                "NOF": 7,
+                "OAL": 5.999999999999999,
+                "RE": 0,
+                "SFDM": 4.385800000000001,
+                "TA": 45,
+                "shoulder-length": 0.2893
+            },
+            "guid": "b0c88e7e-11cf-42fc-bbad-24f01c931575",
+            "holder": {
+                "description": "FM Holder 3/4\" Arbor 1.5\" Gage Length (CAT 50)",
+                "guid": "",
+                "product-id": "22721",
+                "product-link": "https://www.techniksusa.com/wp-content/uploads/2019/01/TKS_cat_facemillarbors.pdf#page=4&zoom=80",
+                "segments": [
+                    {
+                        "height": 0.75,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 0.039370078740158,
+                        "lower-diameter": 3.79724409448819,
+                        "upper-diameter": 3.8759842519685
+                    },
+                    {
+                        "height": 0.135433070866142,
+                        "lower-diameter": 3.8759842519685,
+                        "upper-diameter": 3.8759842519685
+                    },
+                    {
+                        "height": 0.081811023622047,
+                        "lower-diameter": 3.8759842519685,
+                        "upper-diameter": 3.59251968503937
+                    },
+                    {
+                        "height": 0.117992125984252,
+                        "lower-diameter": 3.59251968503937,
+                        "upper-diameter": 3.59251968503937
+                    },
+                    {
+                        "height": 0.081811023622047,
+                        "lower-diameter": 3.59251968503937,
+                        "upper-diameter": 3.8759842519685
+                    },
+                    {
+                        "height": 0.134251968503937,
+                        "lower-diameter": 3.8759842519685,
+                        "upper-diameter": 3.8759842519685
+                    },
+                    {
+                        "height": 0.039370078740158,
+                        "lower-diameter": 3.8759842519685,
+                        "upper-diameter": 3.79724409448819
+                    },
+                    {
+                        "height": 0.11996062992126,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 4,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 1.62566929133858
+                    }
+                ],
+                "type": "holder",
+                "unit": "inches",
+                "vendor": "Techniks"
+            },
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "shaft": {
+                "segments": [
+                    {
+                        "height": 0.7093,
+                        "lower-diameter": 4.385800000000001,
+                        "upper-diameter": 4.385800000000001
+                    },
+                    {
+                        "height": 0.1508,
+                        "lower-diameter": 4.385800000000001,
+                        "upper-diameter": 4.245200000000001
+                    },
+                    {
+                        "height": 0.5823,
+                        "lower-diameter": 4.245200000000001,
+                        "upper-diameter": 2.7559
+                    },
+                    {
+                        "height": 4.385800000000001,
+                        "lower-diameter": 2.7559,
+                        "upper-diameter": 2.7559
+                    }
+                ],
+                "type": "shaft"
+            },
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.147492625368732,
+                        "f_z": 0.012852928782132,
+                        "guid": "6ec2a4c4-417d-cc6b-c63a-128517cf8df2",
+                        "n": 678,
+                        "n_ramp": 678,
+                        "name": "Steel",
+                        "stepdown": 0.06,
+                        "tool-coolant": "air",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 698.8174406608402,
+                        "v_f": 61,
+                        "v_f_leadIn": 61,
+                        "v_f_leadOut": 200,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 61
+                    },
+                    {
+                        "description": "",
+                        "f_n": 0.185185185185185,
+                        "f_z": 0.012169312169312,
+                        "guid": "996a3d65-5d8a-4be8-bbbc-bc64551df2d9",
+                        "n": 540,
+                        "n_ramp": 540,
+                        "name": "4140",
+                        "stepdown": 0.06,
+                        "tool-coolant": "air",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 556.5802624732355,
+                        "v_f": 46,
+                        "v_f_leadIn": 46,
+                        "v_f_leadOut": 200,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 61
+                    }
+                ]
+            },
+            "type": "face mill",
+            "unit": "inches",
+            "vendor": "ZCC"
+        },
+        {
+            "BMC": "hss",
+            "GRADE": "Mill Generic",
+            "description": "6\" ZCC MICRO MILL",
+            "geometry": {
+                "CSP": false,
+                "DC": 5.920000000000001,
+                "HAND": true,
+                "LB": 2.5,
+                "LCF": 0.01,
+                "NOF": 1,
+                "NT": 1,
+                "OAL": 2.5,
+                "RE": 0,
+                "SFDM": 3.8,
+                "TA": 0,
+                "TP": 0,
+                "shoulder-length": 1.5,
+                "thread-profile-angle": 60,
+                "tip-diameter": 0,
+                "tip-length": 0,
+                "tip-offset": 0
+            },
+            "guid": "1bb7cd01-8bbe-4da8-bc50-79fd4afce7d5",
+            "holder": {
+                "description": "FM Holder 1 1/2\" Arbor 2.4\" Gage Length (CAT 50)",
+                "guid": "",
+                "product-id": "22727",
+                "product-link": "",
+                "segments": [
+                    {
+                        "height": 1.65,
+                        "lower-diameter": 3.8,
+                        "upper-diameter": 3.8
+                    },
+                    {
+                        "height": 0.0393701,
+                        "lower-diameter": 3.79724,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.135433,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.081811,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.59252
+                    },
+                    {
+                        "height": 0.117992,
+                        "lower-diameter": 3.59252,
+                        "upper-diameter": 3.59252
+                    },
+                    {
+                        "height": 0.081811,
+                        "lower-diameter": 3.59252,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.134252,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.87598
+                    },
+                    {
+                        "height": 0.0393701,
+                        "lower-diameter": 3.87598,
+                        "upper-diameter": 3.79724
+                    },
+                    {
+                        "height": 0.119961,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 2.75
+                    },
+                    {
+                        "height": 4,
+                        "lower-diameter": 2.75,
+                        "upper-diameter": 1.62567
+                    }
+                ],
+                "type": "holder",
+                "unit": "inches",
+                "vendor": "Techniks"
+            },
+            "last_modified": 1660842976335,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.333333333333333,
+                        "f_z": 0.166666666666667,
+                        "guid": "270f1987-456a-a4f8-60d5-3eb2fca9dbc1",
+                        "n": 600.0000000000002,
+                        "n_ramp": 600.0000000000002,
+                        "name": "Default Preset",
+                        "tool-coolant": "air",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 929.9114254625792,
+                        "v_f": 100,
+                        "v_f_leadIn": 100,
+                        "v_f_leadOut": 100,
+                        "v_f_plunge": 200,
+                        "v_f_ramp": 100,
+                        "v_f_retract": 0
+                    }
+                ]
+            },
+            "type": "face mill",
+            "unit": "inches",
+            "vendor": ""
+        }
+    ],
+    "version": 17
+}
