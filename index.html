@@ -331,6 +331,7 @@ function mkLib(name, rows) {
       unit: type === 'holder' ? (holder?.u === 'in' ? 'in' : 'mm') : (t.u === 'mm' ? 'mm' : 'in'),
       pid: str(t.p), vendor: str(t.v), mat: str(t.m), comment: str(t.c),
       g: t.g || {}, shaft: Array.isArray(t.sh) && t.sh.length ? t.sh : null, shaftUnit: t.shu || null, holder,
+      est: !!t.est,
     };
     let key = lib.slug + '-' + slug(tool.id);
     while (seen.has(key)) key += 'x';
@@ -1115,7 +1116,7 @@ function renderDetails(tool) {
       ['Vendor', tool.vendor, true],
       ['Cutting diameter', fmtDia(g.DC, u, tool)],
       ['Flute length', fmtLen(g.LCF, u, tool)],
-      ['Overall length', fmtLen(g.OAL, u, tool)],
+      ['Overall length', fmtLen(g.OAL, u, tool) + (tool.est ? ' (est.)' : '')],
       ['Shank', fmtDia(g.SFDM, u, tool)],
       ['Flutes', g.NOF ? String(g.NOF) : ''],
     ];
@@ -1147,9 +1148,10 @@ function renderDetails(tool) {
       const glMm = (typeof h.gl === 'number' && h.gl > 0 ? h.gl : H) * MMF(h.u);
       rows.push(['Gauge line to tip', fmtLen(num(g.LB) * MMF(u) + glMm, 'mm', tool)]);
       const ins = (num(g.OAL) - num(g.LB));
-      if (ins > 0) rows.push(['In the holder', fmtLen(ins, u, tool)]);
+      if (ins > 0) rows.push(['In the holder', fmtLen(ins, u, tool) + (tool.est ? ' (est.)' : '')]);
     }
-    html += `<article class="card"><h3>Assembly</h3>${kv(rows)}${tool.comment ? `<p class="note">${esc(tool.comment)}</p>` : ''}</article>`;
+    const estNote = tool.est ? `<p class="note">Fusion has this tool's overall length equal to its stickout, so the viewer seats it at twice the shank diameter. Fix the length in Fusion to replace the estimate.</p>` : '';
+    html += `<article class="card"><h3>Assembly</h3>${kv(rows)}${estNote}${tool.comment ? `<p class="note">${esc(tool.comment)}</p>` : ''}</article>`;
   }
   html += '</div>';
   $('#details').innerHTML = html;

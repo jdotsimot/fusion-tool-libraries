@@ -18,4 +18,6 @@ python3 build_data.py libs tools-data.json
 
 `overrides.json` holds fixes applied on top of the Fusion libraries (for example the Ø.625 carbide drill's overall length) until they are fixed in Fusion itself.
 
+Drills, end mills, taps and shank-type form mills whose overall length equals their stickout in Fusion have nothing inside the holder. The build seats those at twice the shank diameter, keeps the stickout, and the page marks the length "(est.)". Face mills, shell mills, boring bars (Kaiser EWN style) and every other kind are shown as Fusion has them. Fixing the length in Fusion and rebuilding replaces the estimate.
+
 You can also open any Fusion library `.json` straight from the page with **Open a Fusion library (.json)**; it stays on that computer and is not uploaded.
